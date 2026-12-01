@@ -1404,3 +1404,9 @@ real-capture jobs, 5 are real text and none prints: the climbing guide's
 foreword sign-off with the authors' names (`page_005__right`), and the coin
 book's footnote on all 4 coin captures, with no trim involved. Owner's
 documents not changed; retyping is a one-click edit each.
+- Owner's call, same day: the 5 blocks were retyped through the editor's own
+  save routine (`structure_edited` set, `type_auto` kept, `document.json.bak`
+  beside each), the foreword sign-off to paragraph and the 4 coin footnotes to
+  footnote; the three documents re-rendered. All five now print (PDF text
+  checked); the real page numbers (156/157) stay hidden. The other 52
+  page-number blocks were left as they were.

@@ -10495,3 +10495,15 @@ word ("jinn", "erlag" count 1 on two furniture blocks); a fresh clone with no
 (their 5 hidden blocks were already retyped by hand, STATUS 2026-12-01).
 Running headers stay as they were: the only cue that separated the 3 route
 titles came from repeat photographs of one page.
+
+Clause, same day — **checked on the shipped path, not only the eval's replay.**
+Stage 05 v0.4.0 run on a copy of `20261021-103158-a7a95119/page_001` (the
+owner's coin capture; the job itself untouched): `meta.json` lists the
+bul/deu/eng/ita dictionaries, the footnote block "Glberg, Copmarked Cains — A
+History, (56):" is typed `footnote` with the warning written, "156" and "157"
+stay `page_number`, the running header is untouched. It fired on exactly 2
+dictionary words ("cains", "history"): the one-word margin of the design census
+holds on this real photo with nothing to spare. G4 exclusion checked:
+`n_header_det` is only written out (nothing in the eval or the floor scripts
+reads it), and on all 6 runs pass-off minus pass-on equals the number of
+blocks retyped on that page (1 left, 0 right).

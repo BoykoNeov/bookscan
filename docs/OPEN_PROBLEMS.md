@@ -523,6 +523,11 @@ It needs a Bulgarian page carrying an English/other-language block.
   `strip_page_numbers` off brings it back, so the stripping is the cause. No fix
   built; workaround is retyping the block in the editor. A fix (footnote vs page
   number) needs its own pre-registration graded on the framing floor.
+  **Not only a trim effect (census 2026-12-01, RESULTS same day):** in the
+  owner's real-capture documents 5 of 57 page-number blocks are real text, all
+  hidden — the climbing guide's foreword sign-off with the authors' names, and
+  the coin book's footnote on 4 of 4 captures. The owner's documents were not
+  changed.
   **Next:** per fragile mechanism, a
   pre-registered on/off run over the same trims (~1 h each) — owner's call.
 

@@ -10416,3 +10416,28 @@ prints Currency / Finance / (314) once each and no standalone page number
 "100". Turning stripping off is not a workaround: it prints every page number.
 (5) The committed scripts name `W:\temp\claude\footnote_e2e_20261201` only as a
 working folder; a rerun recreates it. It was deleted after this clause.
+
+## 2026-12-01 — Text hidden as "page numbers" in the owner's own documents: one foreword sign-off, and a coin-book footnote on every capture (census, read-only)
+
+Not pre-registered: a read-only census, no statistic chosen, no threshold.
+Prompted by the footnote row above. Every block typed `page_number` (none
+deleted, none hand-edited: `type_auto` = `page_number` on all) in the three
+jobs holding real phone captures; all three render with
+`strip_page_numbers` on, so none of these blocks is printed. Listing in
+`docs/data/pagenumber_census_20261201/census.json`.
+
+| job | page-number blocks | really a page number or the publisher footer | real text hidden |
+|---|---|---|---|
+| `20260829-084115-de3c20d3` (owner's climbing guide, 25 spreads) | 41 | 40 (39 × "www.alpinverlag.at" footer or numeral-shaped junk, 2 empty) | **1**: `page_005__right`, the foreword's last sentence and the three authors' names ("Wir wünschen Ihnen … Axel Jentzsch-Rabl, Andreas Jentzsch und Dieter Wissekal", 21 words) |
+| `20261021-103158-a7a95119` (coin book, 2 captures) | 6 | 4 (156, 157) | **2**: the footnote "Gullberg, Chopmarked Coins – A History, (56)." on both |
+| `20261021-104424-6d43b587` (sweep job, 4 spreads) | 10 | 7 | **2**: the same coin footnote on both coin pages (`Lim JINN` counted as junk) |
+
+Reading: the footnote row's loss is not only a trimmed-frame effect. On real
+captures, with no trim, a footnote line at the page foot is typed a page
+number on every coin capture seen (4 of 4), and on the climbing guide a
+paragraph-length sign-off is. Sorted by eye; "junk" means a read of a footer
+or a numeral, not words of the book. The publisher footer being hidden is
+arguably right (it is a running footer). Nothing in the pipeline or in any
+job was changed. Not checked: the other 20 jobs (test fixtures, not the
+owner's documents), and the PDF itself (Stage 08's skip of `page_number` was
+proven end to end in the row above).

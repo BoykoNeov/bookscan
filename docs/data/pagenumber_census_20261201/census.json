@@ -1,0 +1,701 @@
+{
+ "20260829-084115-de3c20d3": {
+  "strip_page_numbers": true,
+  "page_number_blocks": [
+   {
+    "page": "page_003__left",
+    "bbox": {
+     "x": 292,
+     "y": 2418,
+     "w": 59,
+     "h": 61
+    },
+    "type_auto": "page_number",
+    "n_words": 0,
+    "text": ""
+   },
+   {
+    "page": "page_003__right",
+    "bbox": {
+     "x": 970,
+     "y": 2630,
+     "w": 311,
+     "h": 64
+    },
+    "type_auto": "page_number",
+    "n_words": 3,
+    "text": "www.alpinverlag at A"
+   },
+   {
+    "page": "page_004__left",
+    "bbox": {
+     "x": 282,
+     "y": 2422,
+     "w": 75,
+     "h": 63
+    },
+    "type_auto": "page_number",
+    "n_words": 1,
+    "text": "aA"
+   },
+   {
+    "page": "page_005__left",
+    "bbox": {
+     "x": 53,
+     "y": 2011,
+     "w": 223,
+     "h": 65
+    },
+    "type_auto": "page_number",
+    "n_words": 4,
+    "text": "ch ff Üipinwerlag 2"
+   },
+   {
+    "page": "page_005__right",
+    "bbox": {
+     "x": 464,
+     "y": 1875,
+     "w": 800,
+     "h": 132
+    },
+    "type_auto": "page_number",
+    "n_words": 21,
+    "text": "Wir wünschen Ihnen mit diesem innovativen Führerwerk viel Spaß und schöne Stunden beim Klettersteiggehen Axel Jentzsch-Rabl, Andreas Jentzsch und Dieter Wissekal"
+   },
+   {
+    "page": "page_005__right",
+    "bbox": {
+     "x": 965,
+     "y": 2025,
+     "w": 326,
+     "h": 68
+    },
+    "type_auto": "page_number",
+    "n_words": 4,
+    "text": "www.alpinverlag ‚at yo N"
+   },
+   {
+    "page": "page_006__left",
+    "bbox": {
+     "x": 79,
+     "y": 2182,
+     "w": 296,
+     "h": 72
+    },
+    "type_auto": "page_number",
+    "n_words": 3,
+    "text": "AA www. alpinverlag.at"
+   },
+   {
+    "page": "page_006__right",
+    "bbox": {
+     "x": 986,
+     "y": 2185,
+     "w": 360,
+     "h": 73
+    },
+    "type_auto": "page_number",
+    "n_words": 3,
+    "text": "www.alpinverlag .at A"
+   },
+   {
+    "page": "page_007__left",
+    "bbox": {
+     "x": 78,
+     "y": 2018,
+     "w": 218,
+     "h": 62
+    },
+    "type_auto": "page_number",
+    "n_words": 1,
+    "text": "BA"
+   },
+   {
+    "page": "page_007__right",
+    "bbox": {
+     "x": 958,
+     "y": 2033,
+     "w": 342,
+     "h": 69
+    },
+    "type_auto": "page_number",
+    "n_words": 3,
+    "text": "Www.alpinverlag ‚at N"
+   },
+   {
+    "page": "page_008__left",
+    "bbox": {
+     "x": 61,
+     "y": 2078,
+     "w": 271,
+     "h": 67
+    },
+    "type_auto": "page_number",
+    "n_words": 2,
+    "text": "www. alpinverlag.at"
+   },
+   {
+    "page": "page_008__right",
+    "bbox": {
+     "x": 965,
+     "y": 2074,
+     "w": 353,
+     "h": 72
+    },
+    "type_auto": "page_number",
+    "n_words": 3,
+    "text": "Www.alpinverlag ‚at MEN"
+   },
+   {
+    "page": "page_009__left",
+    "bbox": {
+     "x": 71,
+     "y": 1972,
+     "w": 223,
+     "h": 62
+    },
+    "type_auto": "page_number",
+    "n_words": 4,
+    "text": "ww. EUOWr ca a"
+   },
+   {
+    "page": "page_009__right",
+    "bbox": {
+     "x": 949,
+     "y": 1985,
+     "w": 347,
+     "h": 68
+    },
+    "type_auto": "page_number",
+    "n_words": 2,
+    "text": "www.alpinverlag .at"
+   },
+   {
+    "page": "page_010__left",
+    "bbox": {
+     "x": 65,
+     "y": 2129,
+     "w": 234,
+     "h": 64
+    },
+    "type_auto": "page_number",
+    "n_words": 4,
+    "text": "Ta www. alpinverlag at"
+   },
+   {
+    "page": "page_010__right",
+    "bbox": {
+     "x": 1118,
+     "y": 2147,
+     "w": 352,
+     "h": 68
+    },
+    "type_auto": "page_number",
+    "n_words": 3,
+    "text": "Wwww.alpinverlag ‚at AA"
+   },
+   {
+    "page": "page_011__left",
+    "bbox": {
+     "x": 67,
+     "y": 2037,
+     "w": 242,
+     "h": 66
+    },
+    "type_auto": "page_number",
+    "n_words": 2,
+    "text": ") A"
+   },
+   {
+    "page": "page_011__right",
+    "bbox": {
+     "x": 961,
+     "y": 2064,
+     "w": 353,
+     "h": 68
+    },
+    "type_auto": "page_number",
+    "n_words": 3,
+    "text": "www.alpinverlag .at A"
+   },
+   {
+    "page": "page_012__left",
+    "bbox": {
+     "x": 50,
+     "y": 1981,
+     "w": 263,
+     "h": 61
+    },
+    "type_auto": "page_number",
+    "n_words": 0,
+    "text": ""
+   },
+   {
+    "page": "page_012__right",
+    "bbox": {
+     "x": 951,
+     "y": 2001,
+     "w": 329,
+     "h": 66
+    },
+    "type_auto": "page_number",
+    "n_words": 3,
+    "text": "Www.alpinverlag .at 4A"
+   },
+   {
+    "page": "page_013__left",
+    "bbox": {
+     "x": 49,
+     "y": 2031,
+     "w": 243,
+     "h": 64
+    },
+    "type_auto": "page_number",
+    "n_words": 4,
+    "text": "Al www. alpinverlag at"
+   },
+   {
+    "page": "page_013__right",
+    "bbox": {
+     "x": 915,
+     "y": 2045,
+     "w": 332,
+     "h": 69
+    },
+    "type_auto": "page_number",
+    "n_words": 3,
+    "text": "Www.alpinverlag ‚at 4A"
+   },
+   {
+    "page": "page_014__left",
+    "bbox": {
+     "x": 68,
+     "y": 2027,
+     "w": 235,
+     "h": 67
+    },
+    "type_auto": "page_number",
+    "n_words": 1,
+    "text": "Bi"
+   },
+   {
+    "page": "page_014__right",
+    "bbox": {
+     "x": 963,
+     "y": 2067,
+     "w": 350,
+     "h": 68
+    },
+    "type_auto": "page_number",
+    "n_words": 2,
+    "text": "Wwww.alpinverlag .at"
+   },
+   {
+    "page": "page_015__left",
+    "bbox": {
+     "x": 42,
+     "y": 1903,
+     "w": 241,
+     "h": 59
+    },
+    "type_auto": "page_number",
+    "n_words": 5,
+    "text": "pr ME wen. alpinverlag at"
+   },
+   {
+    "page": "page_015__right",
+    "bbox": {
+     "x": 893,
+     "y": 1928,
+     "w": 320,
+     "h": 66
+    },
+    "type_auto": "page_number",
+    "n_words": 3,
+    "text": "Wwww.alpinverlag .at 4A"
+   },
+   {
+    "page": "page_016__left",
+    "bbox": {
+     "x": 60,
+     "y": 1955,
+     "w": 265,
+     "h": 62
+    },
+    "type_auto": "page_number",
+    "n_words": 3,
+    "text": "www. alpinverlag at"
+   },
+   {
+    "page": "page_016__right",
+    "bbox": {
+     "x": 884,
+     "y": 1965,
+     "w": 317,
+     "h": 69
+    },
+    "type_auto": "page_number",
+    "n_words": 3,
+    "text": "AM Wwww.alpinverlag .at"
+   },
+   {
+    "page": "page_017__right",
+    "bbox": {
+     "x": 984,
+     "y": 2089,
+     "w": 353,
+     "h": 77
+    },
+    "type_auto": "page_number",
+    "n_words": 3,
+    "text": "www.alpinverlag V3: \\"
+   },
+   {
+    "page": "page_018__left",
+    "bbox": {
+     "x": 199,
+     "y": 2050,
+     "w": 122,
+     "h": 28
+    },
+    "type_auto": "page_number",
+    "n_words": 2,
+    "text": "alpinverlag at"
+   },
+   {
+    "page": "page_018__right",
+    "bbox": {
+     "x": 1013,
+     "y": 2032,
+     "w": 336,
+     "h": 73
+    },
+    "type_auto": "page_number",
+    "n_words": 4,
+    "text": "AN www.alpinverlag de N"
+   },
+   {
+    "page": "page_019__left",
+    "bbox": {
+     "x": 54,
+     "y": 2067,
+     "w": 276,
+     "h": 78
+    },
+    "type_auto": "page_number",
+    "n_words": 2,
+    "text": "; alpinverlag.at"
+   },
+   {
+    "page": "page_019__right",
+    "bbox": {
+     "x": 931,
+     "y": 2060,
+     "w": 342,
+     "h": 77
+    },
+    "type_auto": "page_number",
+    "n_words": 1,
+    "text": "Www.alpinverlag"
+   },
+   {
+    "page": "page_020__left",
+    "bbox": {
+     "x": 61,
+     "y": 2161,
+     "w": 297,
+     "h": 72
+    },
+    "type_auto": "page_number",
+    "n_words": 1,
+    "text": "alpinverlag.at"
+   },
+   {
+    "page": "page_020__left",
+    "bbox": {
+     "x": 149,
+     "y": 2195,
+     "w": 207,
+     "h": 31
+    },
+    "type_auto": "page_number",
+    "n_words": 1,
+    "text": "alpinverlag.at"
+   },
+   {
+    "page": "page_020__right",
+    "bbox": {
+     "x": 985,
+     "y": 2154,
+     "w": 365,
+     "h": 82
+    },
+    "type_auto": "page_number",
+    "n_words": 2,
+    "text": "Www.alpinverlag A"
+   },
+   {
+    "page": "page_021__left",
+    "bbox": {
+     "x": 552,
+     "y": 2500,
+     "w": 269,
+     "h": 82
+    },
+    "type_auto": "page_number",
+    "n_words": 1,
+    "text": "alpinverlag.at"
+   },
+   {
+    "page": "page_021__right",
+    "bbox": {
+     "x": 881,
+     "y": 2505,
+     "w": 332,
+     "h": 78
+    },
+    "type_auto": "page_number",
+    "n_words": 1,
+    "text": "Www.alpinverlag"
+   },
+   {
+    "page": "page_022__left",
+    "bbox": {
+     "x": 63,
+     "y": 2094,
+     "w": 284,
+     "h": 71
+    },
+    "type_auto": "page_number",
+    "n_words": 1,
+    "text": "alpinverlag.at"
+   },
+   {
+    "page": "page_022__right",
+    "bbox": {
+     "x": 968,
+     "y": 2102,
+     "w": 359,
+     "h": 78
+    },
+    "type_auto": "page_number",
+    "n_words": 1,
+    "text": "www.alpinverlag"
+   },
+   {
+    "page": "page_024__left",
+    "bbox": {
+     "x": 80,
+     "y": 2326,
+     "w": 321,
+     "h": 81
+    },
+    "type_auto": "page_number",
+    "n_words": 2,
+    "text": "A alpinverlag.at"
+   }
+  ]
+ },
+ "20261021-103158-a7a95119": {
+  "strip_page_numbers": true,
+  "page_number_blocks": [
+   {
+    "page": "page_001__single",
+    "bbox": {
+     "x": 1625,
+     "y": 1937,
+     "w": 336,
+     "h": 31
+    },
+    "type_auto": "page_number",
+    "n_words": 7,
+    "text": "Glberg, Copmarked Cains — A History, (56):"
+   },
+   {
+    "page": "page_001__single",
+    "bbox": {
+     "x": 945,
+     "y": 1981,
+     "w": 42,
+     "h": 28
+    },
+    "type_auto": "page_number",
+    "n_words": 1,
+    "text": "156"
+   },
+   {
+    "page": "page_001__single",
+    "bbox": {
+     "x": 2166,
+     "y": 1975,
+     "w": 45,
+     "h": 28
+    },
+    "type_auto": "page_number",
+    "n_words": 1,
+    "text": "157"
+   },
+   {
+    "page": "page_002__single",
+    "bbox": {
+     "x": 1668,
+     "y": 1927,
+     "w": 359,
+     "h": 29
+    },
+    "type_auto": "page_number",
+    "n_words": 7,
+    "text": "Gullberg, Clopmarked Coins — #1 History, (56)."
+   },
+   {
+    "page": "page_002__single",
+    "bbox": {
+     "x": 994,
+     "y": 1971,
+     "w": 42,
+     "h": 25
+    },
+    "type_auto": "page_number",
+    "n_words": 1,
+    "text": "156"
+   },
+   {
+    "page": "page_002__single",
+    "bbox": {
+     "x": 2241,
+     "y": 1968,
+     "w": 43,
+     "h": 27
+    },
+    "type_auto": "page_number",
+    "n_words": 1,
+    "text": "157"
+   }
+  ]
+ },
+ "20261021-104424-6d43b587": {
+  "strip_page_numbers": true,
+  "page_number_blocks": [
+   {
+    "page": "page_001__left",
+    "bbox": {
+     "x": 338,
+     "y": 2575,
+     "w": 146,
+     "h": 32
+    },
+    "type_auto": "page_number",
+    "n_words": 3,
+    "text": "alpiny erlag at"
+   },
+   {
+    "page": "page_001__right",
+    "bbox": {
+     "x": 1035,
+     "y": 2577,
+     "w": 191,
+     "h": 29
+    },
+    "type_auto": "page_number",
+    "n_words": 1,
+    "text": "www.alpinverlag"
+   },
+   {
+    "page": "page_001__right",
+    "bbox": {
+     "x": 1265,
+     "y": 2538,
+     "w": 99,
+     "h": 74
+    },
+    "type_auto": "page_number",
+    "n_words": 2,
+    "text": "Lim JINN"
+   },
+   {
+    "page": "page_002__single",
+    "bbox": {
+     "x": 1634,
+     "y": 1925,
+     "w": 349,
+     "h": 32
+    },
+    "type_auto": "page_number",
+    "n_words": 8,
+    "text": "3 Gullerg, Clopmarked Cains — A History, (56)."
+   },
+   {
+    "page": "page_002__single",
+    "bbox": {
+     "x": 948,
+     "y": 1969,
+     "w": 42,
+     "h": 27
+    },
+    "type_auto": "page_number",
+    "n_words": 1,
+    "text": "156"
+   },
+   {
+    "page": "page_002__single",
+    "bbox": {
+     "x": 2191,
+     "y": 1968,
+     "w": 44,
+     "h": 26
+    },
+    "type_auto": "page_number",
+    "n_words": 1,
+    "text": "157"
+   },
+   {
+    "page": "page_003__single",
+    "bbox": {
+     "x": 1696,
+     "y": 2008,
+     "w": 358,
+     "h": 34
+    },
+    "type_auto": "page_number",
+    "n_words": 7,
+    "text": "Cullerg, Choprmarked Cains — 1 History, (56)."
+   },
+   {
+    "page": "page_003__single",
+    "bbox": {
+     "x": 1001,
+     "y": 2057,
+     "w": 46,
+     "h": 30
+    },
+    "type_auto": "page_number",
+    "n_words": 1,
+    "text": "156"
+   },
+   {
+    "page": "page_003__single",
+    "bbox": {
+     "x": 2268,
+     "y": 2055,
+     "w": 45,
+     "h": 30
+    },
+    "type_auto": "page_number",
+    "n_words": 1,
+    "text": "157"
+   },
+   {
+    "page": "page_004__right",
+    "bbox": {
+     "x": 995,
+     "y": 2595,
+     "w": 187,
+     "h": 29
+    },
+    "type_auto": "page_number",
+    "n_words": 2,
+    "text": "www.alpinverlag A"
+   }
+  ]
+ }
+}

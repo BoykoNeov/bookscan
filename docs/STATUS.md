@@ -1395,3 +1395,12 @@ P9 follow-on (next step 1 of the 2026-11-12 re-read). Pre-registered
   number) needs its own pre-registration and the framing floor.
 - Workaround, tested (same day): retype the block as a footnote in the editor;
   with stripping left on it then prints and the page number "100" does not.
+
+## 2026-12-01 (later) — Census: real text hidden as "page numbers" in the owner's documents
+
+Read-only, RESULTS row same day, listing in
+`docs/data/pagenumber_census_20261201/`. Of 57 page-number blocks in the three
+real-capture jobs, 5 are real text and none prints: the climbing guide's
+foreword sign-off with the authors' names (`page_005__right`), and the coin
+book's footnote on all 4 coin captures, with no trim involved. Owner's
+documents not changed; retyping is a one-click edit each.

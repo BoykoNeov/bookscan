@@ -1,0 +1,161 @@
+{
+ "n_runs": 75,
+ "lexicons": [
+  [
+   "bul",
+   "deu",
+   "eng",
+   "ita"
+  ]
+ ],
+ "G0_real_text_hidden_before": 6,
+ "G0_pass": true,
+ "G1_real_text_hidden_after": 0,
+ "G1_pass": true,
+ "G2_fn1_runs": 8,
+ "G2_fn1_still_page_number": 0,
+ "G2_pass": true,
+ "G3_unmatched_page_number": 48,
+ "G3_unmatched_retyped": 0,
+ "G3_fraction": 0.0,
+ "G3_pass": true,
+ "runs_with_a_retype": [
+  "en_coins_01__B4",
+  "en_coins_01__B41",
+  "en_coins_01__T4",
+  "en_coins_01__T41",
+  "en_coins_01__all25",
+  "en_coins_01__all41"
+ ],
+ "real_before": [
+  {
+   "run": "en_coins_01__B4",
+   "sub": "left.png",
+   "gt": "FN1",
+   "before": "page_number",
+   "after": "footnote",
+   "bbox": [
+    102,
+    2694,
+    700,
+    39
+   ],
+   "text": "Spalding, astern Focchange Currency and Finance, (314)."
+  },
+  {
+   "run": "en_coins_01__B41",
+   "sub": "left.png",
+   "gt": "FN1",
+   "before": "page_number",
+   "after": "footnote",
+   "bbox": [
+    173,
+    2658,
+    651,
+    43
+   ],
+   "text": "Spalding, astern Fxcchange Currency and Finance, (314)."
+  },
+  {
+   "run": "en_coins_01__T4",
+   "sub": "left.png",
+   "gt": "FN1",
+   "before": "page_number",
+   "after": "footnote",
+   "bbox": [
+    176,
+    2696,
+    655,
+    40
+   ],
+   "text": "Spalding, Fastern Fochange Currency and Finance, (314)."
+  },
+  {
+   "run": "en_coins_01__T41",
+   "sub": "left.png",
+   "gt": "FN1",
+   "before": "page_number",
+   "after": "footnote",
+   "bbox": [
+    111,
+    2661,
+    691,
+    39
+   ],
+   "text": "Spalding, Fasterw F-scchange Currency and Finance, (314). P g 2"
+  },
+  {
+   "run": "en_coins_01__all25",
+   "sub": "left.png",
+   "gt": "FN1",
+   "before": "page_number",
+   "after": "footnote",
+   "bbox": [
+    97,
+    2652,
+    683,
+    38
+   ],
+   "text": "Spalding, Fastern Facchange Currency and Finance,"
+  },
+  {
+   "run": "en_coins_01__all41",
+   "sub": "left.png",
+   "gt": "FN1",
+   "before": "page_number",
+   "after": "footnote",
+   "bbox": [
+    178,
+    2622,
+    648,
+    41
+   ],
+   "text": "Spalding, astern F-xchange Currency and Finance, (314)."
+  }
+ ],
+ "real_after": [],
+ "real_header_reported": [],
+ "unmatched_retyped": [],
+ "fn1": [
+  {
+   "run": "en_coins_01__B4",
+   "furniture_after": "footnote",
+   "type_ok": true
+  },
+  {
+   "run": "en_coins_01__B41",
+   "furniture_after": "footnote",
+   "type_ok": true
+  },
+  {
+   "run": "en_coins_01__T4",
+   "furniture_after": "footnote",
+   "type_ok": true
+  },
+  {
+   "run": "en_coins_01__T41",
+   "furniture_after": "footnote",
+   "type_ok": true
+  },
+  {
+   "run": "en_coins_01__all25",
+   "furniture_after": "footnote",
+   "type_ok": true
+  },
+  {
+   "run": "en_coins_01__all41",
+   "furniture_after": "footnote",
+   "type_ok": true
+  },
+  {
+   "run": "en_coins_01__base",
+   "furniture_after": null,
+   "type_ok": true
+  },
+  {
+   "run": "en_coins_01__repeat",
+   "furniture_after": null,
+   "type_ok": true
+  }
+ ]
+}

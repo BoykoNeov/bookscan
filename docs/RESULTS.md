@@ -10462,3 +10462,36 @@ Reading: other route pages' identical orange banners were typed `heading` or
 the index and the body text; the summit height and the A3 subtitle do not. The
 `page_024__left` block's reading is garbled ("F errata Roghel … SEXfeRENA …"),
 so retyping it alone prints garbled text. Nothing changed in any job.
+
+## 2026-12-01 — Real text hidden as a "page number": a dictionary-word rule brings it back, SHIPPED ON (pre-registered, framing floor)
+
+Pre-registration `docs/data/furniture_prose_prereg_20261201.md` (committed
+before the code). Rule (`pipeline/furniture_text.py`, Stage 05 v0.4.0): a block
+typed `page_number` holding ≥ 2 tokens (≥ 4 characters, a letter) that any of
+the bul/deu/eng/ita Hunspell dictionaries accepts is retyped `footnote`, so it
+prints. Headers untouched (blocked on data). Graded on the 75 framing-floor runs
+(all 8 block-GT rows, same trims), the pass wired into `tools/layout_order_eval`
+after `block_reocr`; before/after recorded in the same run. Evidence:
+`docs/data/furniture_prose_20261201/`.
+
+| gate | bar | result |
+|---|---|---|
+| G0 the gate can fail | ≥ 1 run with real text typed page_number before | **6** runs (`en_coins_01` FN1 on T4, T41, B4, B41, all25, all41) — PASS |
+| G1 real text hidden after | 0 | **0** — PASS |
+| G2 the coin footnote | not page_number wherever matched | 8 of 8 matched runs — PASS |
+| G3 furniture newly printed | ≤ 10 % of unmatched page_number blocks | **0 of 48** — PASS |
+| G4 nothing else moves | pass-off control identical | 6 runs re-run with the pass off: only `n_header_det` differs (3 → 2, the one retyped block; the column counts header + page_number blocks and the diff script missed excluding it) — PASS |
+
+Reading: the footnote is hidden on 6 of the 8 coin-page trims where it is
+found — top trims as well as bottom ones, so this is not only the 4 px bottom
+trim the earlier row named — and the rule prints it on all 6. No page number,
+publisher footer or OCR junk on any of the 8 pages was retyped. Dictionaries
+loaded on every run: bul, deu, eng, ita. Limits: the coin footnote is the only
+real-text positive in this population (one footnote, one page, 6 framings), so
+G1/G2 are n = 1 scene; the threshold's margin on the design census is one
+word ("jinn", "erlag" count 1 on two furniture blocks); a fresh clone with no
+`models/lexicons/` runs the pass inert (stated per page in Stage 05
+`meta.json`, `furniture_text.lexicons`). The owner's documents were not re-run
+(their 5 hidden blocks were already retyped by hand, STATUS 2026-12-01).
+Running headers stay as they were: the only cue that separated the 3 route
+titles came from repeat photographs of one page.

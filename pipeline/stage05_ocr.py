@@ -97,6 +97,7 @@ from pipeline import table_grid as TG
 from pipeline import rescued_type as RT
 from pipeline import caption_eject as CE
 from pipeline import figure_text as FT
+from pipeline import furniture_text as FX
 from pipeline import text_panel as TP
 from pipeline import pdf_text_layer as TL
 from pipeline.second_opinion import (
@@ -114,7 +115,7 @@ from tools.gate1_harness import (
 )
 
 STAGE = "stage05_ocr"
-VERSION = "0.3.0"
+VERSION = "0.4.0"
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
@@ -486,6 +487,12 @@ def run(page_dir: Path, cfg: dict, lang: str | None = None, debug: bool = False,
     lang_params = BL.resolve_params(cfg)
     lang_lexicons = (BL.load_lexicons(BL.lexicon_paths(cfg))
                      if lang_params["enabled"] else {})
+    # Same dictionaries for the page-number prose check; loaded on their own
+    # only if the language label is off.
+    furn_params = FX.resolve_params(cfg)
+    furn_lexicons = (lang_lexicons or BL.load_lexicons(BL.lexicon_paths(cfg))
+                     if furn_params["enabled"] else {})
+    furn_meta: list[dict] = []
     tcfg_oem = int((cfg.get("tesseract", {}) or {}).get("oem", 1))
     t_ocr = time.perf_counter()
     for pl in layout.pages:
@@ -577,6 +584,18 @@ def run(page_dir: Path, cfg: dict, lang: str | None = None, debug: bool = False,
         lang_notes = BL.label_blocks(ordered, lang_code_used, lang_lexicons,
                                      lang_params)
         lang_meta.append({"page": pl.name, "labelled": [vars(n) for n in lang_notes]})
+
+        # A "page number" that reads as prose (>= 2 dictionary words) is real
+        # text Stage 08 would hide — retype it FOOTNOTE so it prints. Changes
+        # the type only. See pipeline/furniture_text.py.
+        ordered, furn_notes = FX.retype_prose_page_numbers(
+            ordered, furn_lexicons, furn_params)
+        furn_meta.append({"page": pl.name,
+                          "examined": [vars(n) for n in furn_notes]})
+        warnings.extend(
+            f"note: page-number block {n.block_id} reads as prose "
+            f"({', '.join(n.dict_words[:4])}), retyped footnote"
+            for n in furn_notes if n.retyped)
         # An intended outcome, not a problem — same "note:" prefix and same
         # reason as the ejections, rescues and grids around it.
         warnings.extend(
@@ -690,6 +709,11 @@ def run(page_dir: Path, cfg: dict, lang: str | None = None, debug: bool = False,
                 **{k: v for k, v in lang_params.items() if k in BL.DEFAULTS},
                 "lexicons": sorted(lang_lexicons),
                 "labelled": lang_meta,
+            },
+            "furniture_text": {
+                **{k: v for k, v in furn_params.items() if k in FX.DEFAULTS},
+                "lexicons": sorted(furn_lexicons),
+                "pages": furn_meta,
             },
             "xy_gap_frac": p["xy_gap_frac"],
             "reads": ["04_layout/layout.json", "03_dewarp/<subpage images>"]

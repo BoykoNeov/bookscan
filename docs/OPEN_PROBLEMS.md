@@ -529,6 +529,15 @@ It needs a Bulgarian page carrying an English/other-language block.
   the coin book's footnote on 4 of 4 captures. The owner's documents were not
   changed. **The same holds for running headers** (census 2026-12-01): 3 of
   8 header blocks are route-page title banners in the climbing guide, hidden.
+  **Page-number half FIXED 2026-12-01** (RESULTS same day, pre-registered):
+  Stage 05 retypes a "page number" holding ≥ 2 dictionary words to footnote
+  (`pipeline/furniture_text.py`); on the floor it prints the coin footnote on
+  all 6 trims that hid it and retypes 0 of 48 real page numbers/footers. Thin:
+  one real positive scene; inert without `models/lexicons/`. **Header half
+  BLOCKED ON DATA:** the repetition cue is void here (the coin "pages" are
+  repeat photos of one page); needs a second book's running headers on
+  distinct pages. Workaround: retype in the editor (done for the 3 route
+  titles 2026-12-01).
   **Next:** per fragile mechanism, a
   pre-registered on/off run over the same trims (~1 h each) — owner's call.
 

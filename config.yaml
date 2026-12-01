@@ -387,6 +387,17 @@ block_lang:
   min_margin: 0.25    # ...and beat the document language by this much
                       # (a bilingual line ties at 0.00 and correctly abstains)
 
+# --- Real text called a page number (Stage 05, pipeline/furniture_text.py) --
+# A "page number" block (Stage 04 calls anything the detector discards in the
+# bottom fifth a page number; Stage 08 hides them) holding >= min_words tokens
+# that a target-language dictionary accepts is retyped FOOTNOTE so it prints.
+# Headers are not touched. Inert without models/lexicons/. Pre-registered:
+# docs/data/furniture_prose_prereg_20261201.md (graded on the framing floor).
+furniture_text:
+  enabled: true
+  min_words: 2
+  min_len: 4
+
 # --- Table cells (Stage 05, pipeline/table_grid.py) -----------------------
 # Works out which cell of its table each word of a TABLE block sits in, so
 # Stage 08 can emit a real <table> instead of one run of words.

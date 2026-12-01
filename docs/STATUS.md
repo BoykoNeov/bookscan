@@ -1429,3 +1429,19 @@ Nothing changed.
   "Dreischusterspitze, 7 al" (the page says 3145 m), the Roghel banner mostly
   misread, "| (a)" trailing the Arzalpenturm title — a word fix in the editor
   is the owner's.
+
+## 2026-12-01 (later still) — Real text called a page number now prints (Stage 05 v0.4.0)
+
+Pre-registered (`docs/data/furniture_prose_prereg_20261201.md`), RESULTS row
+same day, evidence `docs/data/furniture_prose_20261201/`. New
+`pipeline/furniture_text.py`, run in Stage 05 after the block-language label:
+a block typed page number holding ≥ 2 dictionary words (bul/deu/eng/ita
+Hunspell, ≥ 4 characters) becomes a footnote, so it prints, smaller. Nothing
+else about the block changes; headers are never touched (blocked on data).
+`config.yaml` `furniture_text.enabled: true`; inert on a clone without
+`models/lexicons/`. Wired into `tools/layout_order_eval`'s Stage 05 replay so
+the floor grades it. All five gates passed on the 75 framing-floor runs: the
+coin footnote hidden on 6 trims prints on all 6, 0 of 48 real page
+numbers/footers retyped, nothing else moved in a pass-off control. 8 new
+tests; full suite 925 passed (before the doc commits). Jobs already processed
+are not changed; a page re-run through Stage 05 gets the rule.

@@ -1,0 +1,7 @@
+DIFF lo_en_coins_01__B4.json left.png n_header_det 2 | 3
+DIFF lo_en_coins_01__B41.json left.png n_header_det 2 | 3
+DIFF lo_en_coins_01__T4.json left.png n_header_det 2 | 3
+DIFF lo_en_coins_01__T41.json left.png n_header_det 2 | 3
+DIFF lo_en_coins_01__all25.json left.png n_header_det 2 | 3
+DIFF lo_en_coins_01__all41.json left.png n_header_det 2 | 3
+G4 differences: 6

@@ -124,6 +124,8 @@ from pipeline import stage04_layout as S4
 from pipeline import figure_grouping as FG
 from pipeline import block_reocr as BR
 from pipeline import caption_eject as CE
+from pipeline import block_lang as BL
+from pipeline import furniture_text as FX
 from pipeline import stage05_ocr as S5
 from pipeline.page_model import BBox, Block
 
@@ -643,7 +645,25 @@ def stage05_blocks(pl: "S4.PageLayout", img: np.ndarray, twords: list,
             f"recognized {len(twords)} - rescue-dropped {n_dropped} + "
             f"rescue-added {n_added} = {expect}")
 
+    # Page-number prose check (pipeline/furniture_text.py), as Stage 05 runs it
+    # after the passes above. Changes types only. Every page-number and header
+    # block is recorded BEFORE and AFTER with its text and box, so one run gives
+    # both arms (prereg docs/data/furniture_prose_prereg_20261201.md).
+    furn_before = {id(b): b.type.value for b in ordered}
+    fx_params = FX.resolve_params(cfg)
+    ordered, furn_notes = FX.retype_prose_page_numbers(
+        ordered, _furniture_lexicons(cfg) if fx_params["enabled"] else {},
+        fx_params)
+    furniture = [{"before": furn_before[id(b)], "after": b.type.value,
+                  "bbox": [b.bbox.x, b.bbox.y, b.bbox.w, b.bbox.h],
+                  "text": " ".join(wd.text for wd in b.words
+                                   if wd.text.strip())[:160]}
+                 for b in ordered
+                 if furn_before[id(b)] in ("page_number", "header")]
+
     return ordered, {
+        "furniture": furniture,
+        "furniture_lexicons": sorted(_furniture_lexicons(cfg)),
         "orphan_words": n_orphan,
         "n_orphan_blocks": n_after_attach - len(pl.blocks),
         "orphan_notes": orphan_notes,
@@ -666,6 +686,17 @@ def stage05_blocks(pl: "S4.PageLayout", img: np.ndarray, twords: list,
                          f"{r.conf_before} -> {r.n_after}w@{r.conf_after}"
                          for r in rescues],
     }
+
+
+_FX_LEX: dict | None = None
+
+
+def _furniture_lexicons(cfg: dict) -> dict:
+    """The target-language dictionaries, loaded once per eval process."""
+    global _FX_LEX
+    if _FX_LEX is None:
+        _FX_LEX = BL.load_lexicons(BL.lexicon_paths(cfg))
+    return _FX_LEX
 
 
 def det_from_blocks(blocks: list[Block], twords: list, scale: float

@@ -1418,3 +1418,14 @@ Of 8 header blocks, 3 (all in the climbing guide) are route-page title banners
 that do not print: a summit name and height, and two route titles, one with a
 subtitle printed nowhere else. The coin book's 4 are real running headers.
 Nothing changed.
+- Owner's call, same day: the 3 route-page title banners in the climbing guide
+  (`page_019__left`, `page_020__right`, `page_024__left`) retyped header →
+  heading through the editor's own save routine (`structure_edited` set,
+  `type_auto` kept as header, `document.json.bak` beside it; the diff is
+  exactly those 3 types and 3 flags) and the document re-rendered. All three
+  print as headings (PDF text checked); the book-title banner on
+  `page_002__left` and the 32 hidden publisher footers stay hidden (PDF counts
+  equal the visible blocks' counts). The titles print as OCR read them:
+  "Dreischusterspitze, 7 al" (the page says 3145 m), the Roghel banner mostly
+  misread, "| (a)" trailing the Arzalpenturm title — a word fix in the editor
+  is the owner's.

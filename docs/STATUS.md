@@ -1393,4 +1393,5 @@ P9 follow-on (next step 1 of the 2026-11-12 re-read). Pre-registered
 - Cause proven: with `strip_page_numbers` off, Stage 08 prints it again.
 - Nothing in the pipeline changed. A fix (telling a footnote from a page
   number) needs its own pre-registration and the framing floor.
-- Workaround: retype the block as a footnote in the editor.
+- Workaround, tested (same day): retype the block as a footnote in the editor;
+  with stripping left on it then prints and the page number "100" does not.

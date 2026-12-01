@@ -10396,3 +10396,23 @@ decision rests on the three words above, which occur only in the footnote.
 n = one photograph, one trim; the other five trims are known from the floor's
 runs to give the same `page_number` call but were not rendered. No fix built.
 Workaround today: in the editor, change the block's type to footnote.
+
+**Clause to the footnote row (same day, after review; verdict unchanged).**
+(1) *The test words were changed after the counts were seen.* The
+pre-registration named Spalding, Eastern, Exchange, Finance. Read literally:
+Spalding also occurs in a body paragraph (present in both renders), and B4
+misreads Eastern/Exchange, so they are not in its document at all.
+"Currency" and "(314)" in the row's table were added after seeing the data.
+The verdict rests on **Finance alone**, which was registered and meets every
+clause: in both documents, printed uncut, absent trimmed, back with stripping
+off. (2) *The reproduction is exact:* B4's `page_number` box [102, 2694, 700,
+39] is the same as the framing-floor eval's FN1 box on that trim. (3) The local
+model server was not running; the uncut run's book search fell back to the
+non-model path (it abstains either way), and the B4 run never calls it.
+(4) *The workaround, tested:* in the B4 document, stripping back on and that one
+block's `type` set to `footnote` (the field the editor writes; `type_auto`
+keeps the guess; set in the JSON, not clicked in the editor), Stage 08 alone
+prints Currency / Finance / (314) once each and no standalone page number
+"100". Turning stripping off is not a workaround: it prints every page number.
+(5) The committed scripts name `W:\temp\claude\footnote_e2e_20261201` only as a
+working folder; a rerun recreates it. It was deleted after this clause.

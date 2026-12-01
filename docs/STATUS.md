@@ -1445,3 +1445,4 @@ coin footnote hidden on 6 trims prints on all 6, 0 of 48 real page
 numbers/footers retyped, nothing else moved in a pass-off control. 8 new
 tests; full suite 925 passed (before the doc commits). Jobs already processed
 are not changed; a page re-run through Stage 05 gets the rule.
+- Same day: a check is owed on the page-number fix, because its evidence is one footnote and it fired on exactly 2 words. On the next new book, look at the page feet in the PDF for footers printing as footnotes or footnotes missing. Recorded in `docs/OPEN_PROBLEMS.md` P9.

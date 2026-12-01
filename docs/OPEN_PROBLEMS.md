@@ -538,6 +538,17 @@ It needs a Bulgarian page carrying an English/other-language block.
   repeat photos of one page); needs a second book's running headers on
   distinct pages. Workaround: retype in the editor (done for the 3 route
   titles 2026-12-01).
+  **Owed check on the page-number fix (owner agreed 2026-12-01):** its only
+  real positive is ONE footnote (the coin book's, seen on 6 trims = n = 1
+  scene), and on the owner's real photo it fired on exactly 2 dictionary words,
+  the minimum. On the **next new book** processed, look at the foot of its
+  pages in the PDF: (a) a page number or publisher footer printing as a small
+  footnote = the rule fired wrongly; (b) a real footnote missing = it failed to
+  fire. Either case is the second example the rule needs — record it, and only
+  then reconsider `furniture_text.min_words` (never retune on the framing
+  floor, which graded it). Also check that machine has `models/lexicons/`:
+  without them the rule is silently off (Stage 05 `meta.json`,
+  `furniture_text.lexicons` empty).
   **Next:** per fragile mechanism, a
   pre-registered on/off run over the same trims (~1 h each) — owner's call.
 

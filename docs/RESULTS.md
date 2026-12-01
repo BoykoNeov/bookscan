@@ -10367,3 +10367,32 @@ includes two thin rows: `it_geo_04` B6L (3 of 3) and `en_coins_03`'s pairs
 (3 of 3), each from only three bottom-only trims. The registered verdicts
 already treat these rows as "cannot judge — thin"; the supplementary "holds"
 on them is tentative in the same way and needs side trims before it counts.
+
+## 2026-12-01 — The footnote does vanish from the PDF when the frame moves 4 px (CONFIRMED end to end, cause proven)
+
+Pre-registered (`docs/data/footnote_e2e_prereg_20261201.md`, 46b4ccd); inputs,
+scripts and counts in `docs/data/footnote_e2e_20261201/`. Closes the lead in the
+2026-11-12 re-read row, which had read the loss from code only.
+
+`testset/en_coins_01.jpg` through Stages 00–08 on today's config, twice: uncut
+(control) and with 4 px off the bottom (B4, injected at `find_book` exactly as
+the framing floor did; Stage 02 saw the same 4000 × 3000 frame in both).
+
+| run | footnote line typed (Stage 05) | in `document.json` | "Currency" / "Finance" / "(314)" in HTML | in PDF |
+|---|---|---|---|---|
+| uncut | `footnote` | yes | 1 / 1 / 1 | 1 / 1 / 1 |
+| B4 | `page_number` | yes | **0 / 0 / 0** | **0 / 0 / 0** |
+| B4, `strip_page_numbers` false (Stage 08 only) | — | — | 1 / 1 / 1 | — |
+
+**Verdict: confirmed.** A 4 px change of framing turns the footnote into a
+"page number", it stays in the editable document, and the default
+page-number stripping leaves it out of the printed page and the PDF. Turning
+stripping off brings it back (and also prints the real page number "100"),
+so the stripping is the cause.
+
+Notes: "Spalding" is not a usable test word (it also occurs in a body
+paragraph), and the B4 reading of the line differs ("astern Focchange"); the
+decision rests on the three words above, which occur only in the footnote.
+n = one photograph, one trim; the other five trims are known from the floor's
+runs to give the same `page_number` call but were not rendered. No fix built.
+Workaround today: in the editor, change the block's type to footnote.

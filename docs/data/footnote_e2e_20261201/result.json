@@ -1,0 +1,24 @@
+{
+ "prereg": "docs/data/footnote_e2e_prereg_20261201.md (46b4ccd)",
+ "photo": "testset/en_coins_01.jpg",
+ "frame_seen_by_stage02": "4000x3000 in both runs (matches the eval's upright frame)",
+ "runs": {
+  "uncut": {"find_book": "as shipped (abstains, whole frame)",
+            "footnote_block_stage05": {"type": "footnote", "bbox": [102, 2704, 723, 31],
+                                       "text": "1 Spalding, Eastern Exchange Currency and Finance, (314)."},
+            "in_document_json": true, "strip_page_numbers": true,
+            "html_counts": {"Currency": 1, "Finance": 1, "(314)": 1},
+            "pdf_counts": {"Currency": 1, "Finance": 1, "(314)": 1}},
+  "B4": {"find_book": "rect (0, 0, 4000, 2996), applied, no pad",
+         "footnote_block_stage05": {"type": "page_number", "bbox": [102, 2694, 700, 39],
+                                    "text": "Spalding, astern Focchange Currency and Finance, (314)."},
+         "in_document_json": true, "strip_page_numbers": true,
+         "html_counts": {"Currency": 0, "Finance": 0, "(314)": 0, "Focchange": 0},
+         "pdf_counts": {"Currency": 0, "Finance": 0, "(314)": 0, "Focchange": 0}},
+  "B4_strip_page_numbers_false": {"stage": "Stage 08 only, on the B4 document",
+         "html_counts": {"Currency": 1, "Finance": 1, "(314)": 1, "Focchange": 1},
+         "note": "the real page number '100' also prints"}
+ },
+ "verdict": "CONFIRMED: on the B4 framing the footnote is in document.json but absent from the rendered HTML and PDF; page-number stripping is the cause",
+ "decisive_words_note": "'Spalding' also occurs in a body paragraph and B4 misreads 'Eastern Exchange', so Currency / Finance / (314) are the decisive footnote-only words"
+}

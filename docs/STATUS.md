@@ -1380,3 +1380,17 @@ Desk re-read, no pipeline run; P9 follow-on. Pre-registered
   C2: the fragile part is the sole-figure route, not ejection). The footnote's
   stripping is confirmed by reading the code, still not run end to end. The
   population was re-searched and is complete.
+
+## 2026-12-01 — Footnote lost from the PDF on a moved frame: confirmed end to end
+
+P9 follow-on (next step 1 of the 2026-11-12 re-read). Pre-registered
+(`docs/data/footnote_e2e_prereg_20261201.md`), evidence in
+`docs/data/footnote_e2e_20261201/`, RESULTS row same day.
+
+- `en_coins_01` run to the rendered page uncut and with 4 px off the bottom.
+  Uncut, the footnote prints. Trimmed, the detector calls the line a page
+  number; it is still in `document.json` but missing from the HTML and PDF.
+- Cause proven: with `strip_page_numbers` off, Stage 08 prints it again.
+- Nothing in the pipeline changed. A fix (telling a footnote from a page
+  number) needs its own pre-registration and the framing floor.
+- Workaround: retype the block as a footnote in the editor.

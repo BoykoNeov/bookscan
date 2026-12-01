@@ -517,8 +517,13 @@ It needs a Bulgarian page carrying an English/other-language block.
   reader) and the T5right re-read (7/10). Only the footnote's cause is traced.
   The figure rescues, the German order fix and the coin-book pairs hold on every
   trim — but `it_geo_04` (B6L) and `en_coins_03` had only 3 bottom trims, so
-  "holds" there is weak evidence until those pages get more trims. **Next, cheapest first:** (1) run one trimmed `en_coins_01` frame to the
-  rendered page and confirm the footnote is missing; (2) per fragile mechanism, a
+  "holds" there is weak evidence until those pages get more trims. **Footnote loss CONFIRMED end to end 2026-12-01** (RESULTS same day): with
+  4 px off the bottom the footnote is typed a page number, stays in
+  `document.json`, and is missing from the HTML and the PDF; turning
+  `strip_page_numbers` off brings it back, so the stripping is the cause. No fix
+  built; workaround is retyping the block in the editor. A fix (footnote vs page
+  number) needs its own pre-registration graded on the framing floor.
+  **Next:** per fragile mechanism, a
   pre-registered on/off run over the same trims (~1 h each) — owner's call.
 
 ---

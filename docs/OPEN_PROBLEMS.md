@@ -527,7 +527,8 @@ It needs a Bulgarian page carrying an English/other-language block.
   owner's real-capture documents 5 of 57 page-number blocks are real text, all
   hidden — the climbing guide's foreword sign-off with the authors' names, and
   the coin book's footnote on 4 of 4 captures. The owner's documents were not
-  changed.
+  changed. **The same holds for running headers** (census 2026-12-01): 3 of
+  8 header blocks are route-page title banners in the climbing guide, hidden.
   **Next:** per fragile mechanism, a
   pre-registered on/off run over the same trims (~1 h each) — owner's call.
 

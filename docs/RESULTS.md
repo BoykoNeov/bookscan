@@ -10441,3 +10441,24 @@ arguably right (it is a running footer). Nothing in the pipeline or in any
 job was changed. Not checked: the other 20 jobs (test fixtures, not the
 owner's documents), and the PDF itself (Stage 08's skip of `page_number` was
 proven end to end in the row above).
+
+## 2026-12-01 — Running headers in the owner's documents: 3 of 8 are route-page title banners, hidden from the PDF (census, read-only, judged by eye)
+
+Not pre-registered: a read-only census like the page-number one above.
+Every block typed `header` (stripped while `strip_running_headers` is on, the
+default and the setting in all three documents) in the three real-capture
+jobs; none hand-edited. Listing in `docs/data/header_census_20261201/census.json`.
+Each climbing-guide block was looked at on its page image.
+
+| job | header blocks | a real running header (or harmless) | real content hidden |
+|---|---|---|---|
+| `20260829-084115-de3c20d3` (climbing guide) | 4 | 1: `page_002__left`, the book-title banner, printed again just below it | **3**, all on route opening pages: `page_019__left` "Dreischusterspitze, 3145 m" (summit and height; printed nowhere else); `page_020__right` the title banner "Sextener Dolomiten · Arzalpenturm-Klettersteig · A1"; `page_024__left` the title banner "A3 Ferrata Roghel, Ferrata Gabriella — Großartige Klettersteigkombination in den Sextenern · Forc. tra le Guglie, 2570 m" (subtitle printed nowhere else) |
+| `20261021-103158-a7a95119` (coin book) | 2 | 2 ("Chopmarked Coins by Nationality – Peru") | 0 |
+| `20261021-104424-6d43b587` (sweep job) | 2 | 2 (same) | 0 |
+
+Reading: other route pages' identical orange banners were typed `heading` or
+`other` (e.g. `page_025__left`, `page_022__right`) and print; these three got
+`header` and the route page starts with no title. The route names do survive in
+the index and the body text; the summit height and the A3 subtitle do not. The
+`page_024__left` block's reading is garbled ("F errata Roghel … SEXfeRENA …"),
+so retyping it alone prints garbled text. Nothing changed in any job.

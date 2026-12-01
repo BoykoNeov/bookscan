@@ -1410,3 +1410,11 @@ documents not changed; retyping is a one-click edit each.
   footnote; the three documents re-rendered. All five now print (PDF text
   checked); the real page numbers (156/157) stay hidden. The other 52
   page-number blocks were left as they were.
+
+## 2026-12-01 (later) — Census: running headers in the owner's documents
+
+Read-only, RESULTS row same day, listing in `docs/data/header_census_20261201/`.
+Of 8 header blocks, 3 (all in the climbing guide) are route-page title banners
+that do not print: a summit name and height, and two route titles, one with a
+subtitle printed nowhere else. The coin book's 4 are real running headers.
+Nothing changed.

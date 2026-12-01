@@ -1,0 +1,129 @@
+{
+ "20260829-084115-de3c20d3": {
+  "strip_running_headers": true,
+  "header_blocks": [
+   {
+    "page": "page_002__left",
+    "bbox": {
+     "x": 3,
+     "y": 279,
+     "w": 1501,
+     "h": 208
+    },
+    "page_h": 3060,
+    "type_auto": "header",
+    "edited": false,
+    "n_words": 6,
+    "text": "Klettersteigführer Dolomiten - Südtirol - Gardasee"
+   },
+   {
+    "page": "page_019__left",
+    "bbox": {
+     "x": 944,
+     "y": 103,
+     "w": 340,
+     "h": 57
+    },
+    "page_h": 2171,
+    "type_auto": "header",
+    "edited": false,
+    "n_words": 3,
+    "text": "Dreischusterspitze, 7 al"
+   },
+   {
+    "page": "page_020__right",
+    "bbox": {
+     "x": 11,
+     "y": 1,
+     "w": 1417,
+     "h": 163
+    },
+    "page_h": 2274,
+    "type_auto": "header",
+    "edited": false,
+    "n_words": 5,
+    "text": "Sextener Dolomiten Arzalpenturm-Klettersteig | (a)"
+   },
+   {
+    "page": "page_024__left",
+    "bbox": {
+     "x": 7,
+     "y": 1,
+     "w": 1598,
+     "h": 189
+    },
+    "page_h": 2570,
+    "type_auto": "header",
+    "edited": false,
+    "n_words": 17,
+    "text": "© F errata Roghel, Ferrata Gabriella 5202720 il jan in den SEXfeRENA 15 BForcitralle Guglie, 2570 m"
+   }
+  ]
+ },
+ "20261021-103158-a7a95119": {
+  "strip_running_headers": true,
+  "header_blocks": [
+   {
+    "page": "page_001__single",
+    "bbox": {
+     "x": 275,
+     "y": 91,
+     "w": 418,
+     "h": 38
+    },
+    "page_h": 2114,
+    "type_auto": "header",
+    "edited": false,
+    "n_words": 6,
+    "text": "Chopmarked Cains by Nationality - Peru"
+   },
+   {
+    "page": "page_002__single",
+    "bbox": {
+     "x": 307,
+     "y": 85,
+     "w": 430,
+     "h": 39
+    },
+    "page_h": 2104,
+    "type_auto": "header",
+    "edited": false,
+    "n_words": 6,
+    "text": "Chopmarked Coins by Nationality - Peru"
+   }
+  ]
+ },
+ "20261021-104424-6d43b587": {
+  "strip_running_headers": true,
+  "header_blocks": [
+   {
+    "page": "page_002__single",
+    "bbox": {
+     "x": 311,
+     "y": 86,
+     "w": 416,
+     "h": 39
+    },
+    "page_h": 2104,
+    "type_auto": "header",
+    "edited": false,
+    "n_words": 6,
+    "text": "Chopmarked Cains by Nationality - Peru"
+   },
+   {
+    "page": "page_003__single",
+    "bbox": {
+     "x": 320,
+     "y": 85,
+     "w": 435,
+     "h": 44
+    },
+    "page_h": 2198,
+    "type_auto": "header",
+    "edited": false,
+    "n_words": 6,
+    "text": "Chobmarked Coins by Nationality - Peru"
+   }
+  ]
+ }
+}

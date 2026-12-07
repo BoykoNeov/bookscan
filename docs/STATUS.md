@@ -1446,3 +1446,12 @@ numbers/footers retyped, nothing else moved in a pass-off control. 8 new
 tests; full suite 925 passed (before the doc commits). Jobs already processed
 are not changed; a page re-run through Stage 05 gets the rule.
 - Same day: a check is owed on the page-number fix, because its evidence is one footnote and it fired on exactly 2 words. On the next new book, look at the page feet in the PDF for footers printing as footnotes or footnotes missing. Recorded in `docs/OPEN_PROBLEMS.md` P9.
+
+## 2026-12-07 — Granite Docling V2 2B tried as a block reader and refused
+
+The owner shared a post about IBM's Granite Docling V2 2B and said "test it". Pre-registered
+(`docs/data/docling_prereg_20261207.md`), then read the 26 tables/panels/maps/no-text blocks
+of the 2026-10-21 set with it in a separate venv under `W:\temp\claude\docling`. Result in
+RESULTS 2026-12-07: WER 0.229 vs qwen's 0.027 on the 20 table+panel blocks; 7 of 14 panels
+and both maps came back empty; it misreads ¾ as ¼ too; invents no text. Refused as a
+reader. Its layout/reading-order claim was not tested. Nothing in the pipeline changed.

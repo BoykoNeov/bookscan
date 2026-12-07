@@ -10507,3 +10507,47 @@ holds on this real photo with nothing to spare. G4 exclusion checked:
 `n_header_det` is only written out (nothing in the eval or the floor scripts
 reads it), and on all 6 runs pass-off minus pass-on equals the number of
 blocks retyped on that page (1 left, 0 right).
+
+## 2026-12-07 — Granite Docling V2 2B reads the owner's tables and panels (pre-registered, REFUSED as a reader)
+
+Pre-registration: `docs/data/docling_prereg_20261207.md` (committed before any read).
+Inputs/outputs: `docs/data/docling_20261207/` (`read.py`, `score_docling.py`,
+`readings_docling.json` with the raw DocLang, `scores_docling.json`). Same 26 scored
+blocks, same references and scorer as 2026-10-21; the page crops were given to the model
+unmodified; bf16, greedy, isolated venv (transformers 5.12.1 in the project is untouched).
+
+| arm (tables + panels, 20 blocks) | WER | CER | number recall | wrong numbers |
+|---|---|---|---|---|
+| Tesseract | 0.738 | 0.635 | 0.197 | 80 |
+| qwen3.6:27b page | **0.027** | 0.007 | 0.976 | 11 |
+| gemma4:31b page | 0.043 | 0.024 | 0.952 | 20 |
+| **Docling `<doclang>`** | 0.229 | 0.218 | 0.865 | 16 |
+| Docling `<doclang> [<ocr>]` | 0.856 | 0.821 | 0.034 | 4 |
+
+By stratum, Docling `<doclang>`: tables (6) WER 0.080 vs qwen 0.016; panels (14) WER
+0.577 vs qwen 0.052. `[<table>]` on the tables: 0.081 (same as the full prompt).
+
+Pre-registered decisions: (1) **worse than qwen** (0.229 is 8.5x qwen's WER; the bar for
+"competitive" was 1.25x). It is not even competitive on tables alone (5x). (2) No invented
+text: 0 tokens on all 4 no-text blocks — PASS (as qwen). (3) Mistake flag: not computed as
+a candidate because (1) failed; reported anyway, no direction meets the bar: qwen flagged
+against Docling catches 0.125 of qwen's wrong numbers on the tables; Docling flagged
+against qwen catches 0.46 of its wrong numbers. **Docling makes the same ¾→¼ misreading**
+(page_005 table: the references' six "¾" come out as "1/4" in places), so a second reader
+of a different family does not catch it either — one more negative for P2a. (4) Language:
+the blocks are German/Italian/English and tables read acceptably; the failures below are
+not about language.
+
+What failed: **7 of the 14 panels came back empty** (`<doclang></doclang>`), both maps
+too, with the full prompt — the model treats coloured boxes and icon sidebars as pictures
+and returns nothing; `[<ocr>]` returned nothing on all 6 tables. Where it reads, it prints
+decorative symbols (● ◆ ↑) as tokens; the scorer counts those as wrong tokens, which
+inflates its "wrong numbers" a little (not re-scored: the scorer was fixed beforehand).
+Speed: 248 s for the whole `<doclang>` pass on the 5090 at below-normal priority; many
+blocks under 3 s, a few 25–37 s (long outputs).
+
+Not tested, stated in the pre-registration: layout and reading order (its other claim),
+whole spreads, close-ups, anything in the pipeline. Its published 95.8 % is on clean pages;
+this is the first measurement on photographed, flattened, multi-column guidebook blocks.
+Verdict: not a reader for this book; a separate layout-and-order test remains possible
+and is not licensed by this row.

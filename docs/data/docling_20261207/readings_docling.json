@@ -1,0 +1,402 @@
+{
+ "page_003__right__b011": {
+  "full": {
+   "raw": "<doclang><table><location value=\"0\"/><location value=\"0\"/><location value=\"511\"/><location value=\"511\"/><ched/>F<ched/>Sellagruppe/Langkofelgruppe<lcel/><lcel/><lcel/><lcel/><lcel/><nl/><ecel/><fcel/>F1 Pisciadù Klettersteig<fcel/>1,6<fcel/>4½ Std.<fcel/>C<fcel/>650 Hm<fcel/>530 Hm<fcel/>214<nl/><ecel/><fcel/>F2 Boèseekofel Klettersteig<fcel/>1,9<fcel/>3½ Std.<fcel/>C/D<fcel/>400 Hm<fcel/>200 Hm<fcel/>218<nl/><ecel/><fcel/>F2 Boèseekofel Normalweg<fcel/>1,2<fcel/>2½ Std.<fcel/>A/B<fcel/>715 Hm<fcel/>300 Hm<fcel/>218<nl/><ecel/><fcel/>F3 Vallon Klettersteig<fcel/>1,6<fcel/>4¼ Std.<fcel/>C<fcel/>650 Hm<fcel/>100 Hm<fcel/>222<nl/><ecel/><fcel/>F3 Lichtenfelserweg<fcel/>1,5<fcel/>4¼ Std.<fcel/>A<fcel/>650 Hm<fcel/>300 Hm<fcel/>222<nl/><ecel/><fcel/>F4 Via attrezzata Cesare Piazzetta<fcel/>2,2<fcel/>5½ Std.<fcel/>D, 1-<fcel/>950 Hm<fcel/>320 Hm<fcel/>226<nl/><ecel/><fcel/>F5 Pößnecker Klettersteig<fcel/>2,6<fcel/>6½ Std.<fcel/>C/D, 2<fcel/>1040 Hm<fcel/>660 Hm<fcel/>230<nl/><ecel/><fcel/>F6 Rodella Klettersteig<fcel/>1,5<fcel/>1¼ Std.<fcel/>C/D<fcel/>340 Hm<fcel/>115 Hm<fcel/>234<nl/><ecel/><fcel/>F7 Furcela de Saslonch Klettersteig<fcel/>1,5<fcel/>2½ Std.<fcel/>C<fcel/>535 Hm<fcel/>150 Hm<fcel/>236<nl/><ecel/><fcel/>F8 Oskar Schuster Steig<fcel/>2,3<fcel/>6½ Std.<fcel/>B/C, 1+<fcel/>1200 Hm<fcel/>380 Hm<fcel/>238<nl/><ecel/><fcel/>Sentiero attrezzato Pian de Siela<fcel/>1,5<fcel/>5¾ Std.<fcel/>B<fcel/>930 Hm<fcel/>100 Hm<fcel/>App<nl/></table></doclang>",
+   "text": "F Sellagruppe/Langkofelgruppe\nF1 Pisciadù Klettersteig 1,6 4½ Std. C 650 Hm 530 Hm 214\nF2 Boèseekofel Klettersteig 1,9 3½ Std. C/D 400 Hm 200 Hm 218\nF2 Boèseekofel Normalweg 1,2 2½ Std. A/B 715 Hm 300 Hm 218\nF3 Vallon Klettersteig 1,6 4¼ Std. C 650 Hm 100 Hm 222\nF3 Lichtenfelserweg 1,5 4¼ Std. A 650 Hm 300 Hm 222\nF4 Via attrezzata Cesare Piazzetta 2,2 5½ Std. D, 1- 950 Hm 320 Hm 226\nF5 Pößnecker Klettersteig 2,6 6½ Std. C/D, 2 1040 Hm 660 Hm 230\nF6 Rodella Klettersteig 1,5 1¼ Std. C/D 340 Hm 115 Hm 234\nF7 Furcela de Saslonch Klettersteig 1,5 2½ Std. C 535 Hm 150 Hm 236\nF8 Oskar Schuster Steig 2,3 6½ Std. B/C, 1+ 1200 Hm 380 Hm 238\nSentiero attrezzato Pian de Siela 1,5 5¾ Std. B 930 Hm 100 Hm App",
+   "seconds": 27.9,
+   "new_tokens": 428
+  },
+  "ocr": {
+   "raw": "<doclang></doclang>",
+   "text": "",
+   "seconds": 1.0,
+   "new_tokens": 3
+  },
+  "table": {
+   "raw": "<doclang><table><ched/>F<ched/>Sellagruppe/Langkofelgruppe<lcel/><lcel/><lcel/><lcel/><lcel/><nl/><ecel/><fcel/>F1 Pisciadù Klettersteig<fcel/>1,6<fcel/>4½ Std.<fcel/>C<fcel/>650 Hm<fcel/>530 Hm<fcel/>214<nl/><ecel/><fcel/>F2 Boèseekofel Klettersteig<fcel/>1,9<fcel/>3½ Std.<fcel/>C/D<fcel/>400 Hm<fcel/>200 Hm<fcel/>218<nl/><ecel/><fcel/>F2 Boèseekofel Normalweg<fcel/>1,2<fcel/>2½ Std.<fcel/>A/B<fcel/>715 Hm<fcel/>300 Hm<fcel/>218<nl/><ecel/><fcel/>F3 Vallon Klettersteig<fcel/>1,6<fcel/>4¼ Std.<fcel/>C<fcel/>650 Hm<fcel/>100 Hm<fcel/>222<nl/><ecel/><fcel/>F3 Lichtenfelserweg<fcel/>1,5<fcel/>4¼ Std.<fcel/>A<fcel/>650 Hm<fcel/>300 Hm<fcel/>222<nl/><ecel/><fcel/>F4 Via attrezzata Cesare Piazzetta<fcel/>2,2<fcel/>5½ Std.<fcel/>D, 1-<fcel/>950 Hm<fcel/>320 Hm<fcel/>226<nl/><ecel/><fcel/>F5 Pößnecker Klettersteig<fcel/>2,6<fcel/>6½ Std.<fcel/>C/D, 2<fcel/>1040 Hm<fcel/>660 Hm<fcel/>230<nl/><ecel/><fcel/>F6 Rodella Klettersteig<fcel/>1,5<fcel/>1¼ Std.<fcel/>C/D<fcel/>340 Hm<fcel/>115 Hm<fcel/>234<nl/><ecel/><fcel/>F7 Furcela de Saslonch Klettersteig<fcel/>1,5<fcel/>2½ Std.<fcel/>C<fcel/>535 Hm<fcel/>150 Hm<fcel/>236<nl/><ecel/><fcel/>F8 Oskar Schuster Steig<fcel/>2,3<fcel/>6½ Std.<fcel/>B/C, 1+<fcel/>1200 Hm<fcel/>380 Hm<fcel/>238<nl/><ecel/><fcel/>Sentiero attrezzato Pian de Siela<fcel/>1,5<fcel/>5¾ Std.<fcel/>B<fcel/>930 Hm<fcel/>100 Hm<fcel/>App<nl/></table></doclang>",
+   "text": "F Sellagruppe/Langkofelgruppe\nF1 Pisciadù Klettersteig 1,6 4½ Std. C 650 Hm 530 Hm 214\nF2 Boèseekofel Klettersteig 1,9 3½ Std. C/D 400 Hm 200 Hm 218\nF2 Boèseekofel Normalweg 1,2 2½ Std. A/B 715 Hm 300 Hm 218\nF3 Vallon Klettersteig 1,6 4¼ Std. C 650 Hm 100 Hm 222\nF3 Lichtenfelserweg 1,5 4¼ Std. A 650 Hm 300 Hm 222\nF4 Via attrezzata Cesare Piazzetta 2,2 5½ Std. D, 1- 950 Hm 320 Hm 226\nF5 Pößnecker Klettersteig 2,6 6½ Std. C/D, 2 1040 Hm 660 Hm 230\nF6 Rodella Klettersteig 1,5 1¼ Std. C/D 340 Hm 115 Hm 234\nF7 Furcela de Saslonch Klettersteig 1,5 2½ Std. C 535 Hm 150 Hm 236\nF8 Oskar Schuster Steig 2,3 6½ Std. B/C, 1+ 1200 Hm 380 Hm 238\nSentiero attrezzato Pian de Siela 1,5 5¾ Std. B 930 Hm 100 Hm App",
+   "seconds": 11.8,
+   "new_tokens": 424
+  }
+ },
+ "page_003__right__b023": {
+  "full": {
+   "raw": "<doclang><table><location value=\"0\"/><location value=\"0\"/><location value=\"511\"/><location value=\"511\"/><fcel/>11 Latemartürme-Klettersteig<fcel/>1,3<fcel/>6 Std.<fcel/>C<fcel/>960 Hm<fcel/>160 Hm<fcel/>276<nl/><fcel/>12 Sentiero attrezzato Attilio Sieff<fcel/>1,2<fcel/>3¼ Std.<fcel/>B<fcel/>550 Hm<fcel/>80 Hm<fcel/>280<nl/></table></doclang>",
+   "text": "11 Latemartürme-Klettersteig 1,3 6 Std. C 960 Hm 160 Hm 276\n12 Sentiero attrezzato Attilio Sieff 1,2 3¼ Std. B 550 Hm 80 Hm 280",
+   "seconds": 2.3,
+   "new_tokens": 77
+  },
+  "ocr": {
+   "raw": "<doclang></doclang>",
+   "text": "",
+   "seconds": 0.4,
+   "new_tokens": 3
+  },
+  "table": {
+   "raw": "<doclang><table><fcel/>11 Latemartürme-Klettersteig<fcel/>1,3<fcel/>6 Std.<fcel/>C<fcel/>960 Hm<fcel/>160 Hm<fcel/>276<nl/><fcel/>12 Sentiero attrezzato Attilio Sieff<fcel/>1,2<fcel/>3¼ Std.<fcel/>B<fcel/>550 Hm<fcel/>80 Hm<fcel/>280<nl/></table></doclang>",
+   "text": "11 Latemartürme-Klettersteig 1,3 6 Std. C 960 Hm 160 Hm 276\n12 Sentiero attrezzato Attilio Sieff 1,2 3¼ Std. B 550 Hm 80 Hm 280",
+   "seconds": 2.3,
+   "new_tokens": 73
+  }
+ },
+ "page_004__right__b014": {
+  "full": {
+   "raw": "<doclang><table><location value=\"0\"/><location value=\"0\"/><location value=\"511\"/><location value=\"511\"/><ched/>P<ched/>Brentagruppe<ecel/><ecel/><ecel/><ched/>A/B<ched/>400 Hm<ched/>100 Hm<ched/>410<nl/><fcel/>●<fcel/>P1 Sentiero Gustavo Vidi<fcel/>1,4<fcel/>3 Std.<fcel/>A/B<fcel/>400 Hm<fcel/>100 Hm<fcel/>412<nl/><fcel/>●<fcel/>P2 Sentiero delle Palette<fcel/>2,0<fcel/>8 Std.<fcel/>A/B<fcel/>400 Hm<fcel/>100 Hm<ucel/><nl/><fcel/>●<fcel/>P3 Sentiero Claudio Costanzi<fcel/>2,8<fcel/>10½ Std.<fcel/>B/C, I<fcel/>1500 Hm<fcel/>1000 Hm<fcel/>414<nl/><fcel/>●<fcel/>P4 Sentiero di Val Gelada<fcel/>1,7<fcel/>6½ Std.<fcel/>B/C<fcel/>420 Hm<fcel/>100 Hm<fcel/>417<nl/><fcel/>●<fcel/>P5 Sentiero SOSAT<fcel/>1,6<fcel/>3 Std.<fcel/>B/C<fcel/>300 Hm<fcel/>160 Hm<fcel/>418<nl/><fcel/>●<fcel/>P6 Sentiero Osvaldo Orsi<fcel/>1,5<fcel/>5½ Std.<fcel/>A/B, I-<fcel/>1140 Hm<fcel/>120 Hm<fcel/>421<nl/><fcel/>●<fcel/>P7 Sentiero attrezzato Felice Spellini<fcel/>1,8<fcel/>4-5 Std.<fcel/>C<fcel/>450 Hm<fcel/>280 Hm<fcel/>422<nl/><fcel/>●<fcel/>P8 Sentiero Alfredo Benini<fcel/>1,7<fcel/>4 Std.<fcel/>B<fcel/>650 Hm<fcel/>360 Hm<fcel/>424<nl/><fcel/>●<fcel/>P9 Sentiero Bocchette Alte (O. Detassis)<fcel/>2,6<fcel/>6 Std.<fcel/>C<fcel/>860 Hm<fcel/>490 Hm<fcel/>428<nl/><fcel/>●<fcel/>P10 Via delle Bocchette Centrale<fcel/>2,3<fcel/>4-5 Std.<fcel/>B<fcel/>820 Hm<fcel/>150 Hm<fcel/>432<nl/><fcel/>●<fcel/>P11 Sent. Brentari/Sent. del Cege<fcel/>2,6<fcel/>5-7 Std.<fcel/>C<fcel/>750 Hm<fcel/>200 Hm<fcel/>436<nl/><fcel/>●<fcel/>P12 Via Ferrata Ettore Castiglioni<fcel/>1,6<fcel/>2½ Std.<fcel/>C<fcel/>450 Hm<fcel/>160 Hm<fcel/>440<nl/><fcel/>●<fcel/>P13 Ferrata Artpinistico delle Niere<fcel/>1,3<fcel/>2 Std.<fcel/>B/C<fcel/>230 Hm<fcel/>200 Hm<fcel/>442<nl/><fcel/>●<fcel/>P14 Via ferrata delle Aquile<fcel/>2,0<fcel/>2¾ Std.<fcel/>C/D, Var. E<fcel/>200 Hm<fcel/>150 Hm<fcel/>446<nl/><fcel/>●<fcel/>Sentiero dei Fiori - Adamello<fcel/>2,2<fcel/>5¼ Std.<fcel/>A/B, I- (B/C)<fcel/>760 Hm<fcel/>250 Hm<fcel/>App<nl/><fcel/>●<fcel/><![CDATA[Ferrata Corna dell'Capre - Iseo See]]><fcel/>2,0<fcel/>2 Std.<fcel/>C/D<fcel/>210 Hm<fcel/>200 Hm<fcel/>App<nl/><fcel/>●<fcel/>Ferrata Corna del Bene - Iseo See<fcel/>2,0<fcel/>4¼ Std.<fcel/>C/D<fcel/>1010 Hm<fcel/>160 Hm<fcel/>App<nl/></table></doclang>",
+   "text": "P Brentagruppe A/B 400 Hm 100 Hm 410\n● P1 Sentiero Gustavo Vidi 1,4 3 Std. A/B 400 Hm 100 Hm 412\n● P2 Sentiero delle Palette 2,0 8 Std. A/B 400 Hm 100 Hm\n● P3 Sentiero Claudio Costanzi 2,8 10½ Std. B/C, I 1500 Hm 1000 Hm 414\n● P4 Sentiero di Val Gelada 1,7 6½ Std. B/C 420 Hm 100 Hm 417\n● P5 Sentiero SOSAT 1,6 3 Std. B/C 300 Hm 160 Hm 418\n● P6 Sentiero Osvaldo Orsi 1,5 5½ Std. A/B, I- 1140 Hm 120 Hm 421\n● P7 Sentiero attrezzato Felice Spellini 1,8 4-5 Std. C 450 Hm 280 Hm 422\n● P8 Sentiero Alfredo Benini 1,7 4 Std. B 650 Hm 360 Hm 424\n● P9 Sentiero Bocchette Alte (O. Detassis) 2,6 6 Std. C 860 Hm 490 Hm 428\n● P10 Via delle Bocchette Centrale 2,3 4-5 Std. B 820 Hm 150 Hm 432\n● P11 Sent. Brentari/Sent. del Cege 2,6 5-7 Std. C 750 Hm 200 Hm 436\n● P12 Via Ferrata Ettore Castiglioni 1,6 2½ Std. C 450 Hm 160 Hm 440\n● P13 Ferrata Artpinistico delle Niere 1,3 2 Std. B/C 230 Hm 200 Hm 442\n● P14 Via ferrata delle Aquile 2,0 2¾ Std. C/D, Var. E 200 Hm 150 Hm 446\n● Sentiero dei Fiori - Adamello 2,2 5¼ Std. A/B, I- (B/C) 760 Hm 250 Hm App\n● 2,0 2 Std. C/D 210 Hm 200 Hm App\n● Ferrata Corna del Bene - Iseo See 2,0 4¼ Std. C/D 1010 Hm 160 Hm App",
+   "seconds": 18.3,
+   "new_tokens": 666
+  },
+  "ocr": {
+   "raw": "<doclang></doclang>",
+   "text": "",
+   "seconds": 0.6,
+   "new_tokens": 3
+  },
+  "table": {
+   "raw": "<doclang><table><ched/>P Brentagruppe<ecel/><ched/>1,4<ched/>3 Std.<ched/>A/B<ched/>400 Hm<ched/>100 Hm<ched/>410<nl/><fcel/>● P1 Sentiero Gustavo Vidi<fcel/>1,4<fcel/>3 Std.<fcel/>A/B<fcel/>400 Hm<fcel/>100 Hm<fcel/>412<nl/><fcel/>● P2 Sentiero delle Palette<fcel/>2,0<fcel/>8 Std.<fcel/>A/B<fcel/>400 Hm<fcel/>100 Hm<ucel/><nl/><fcel/>● P3 Sentiero Claudio Costanzi<fcel/>2,8<fcel/>10½ Std.<fcel/>B/C, I<fcel/>1500 Hm<fcel/>1000 Hm<fcel/>414<nl/><fcel/>● P4 Sentiero di Val Gelada<fcel/>1,7<fcel/>6½ Std.<fcel/>B/C<fcel/>420 Hm<fcel/>100 Hm<fcel/>417<nl/><fcel/>● P5 Sentiero SOSAT<fcel/>1,6<fcel/>3 Std.<fcel/>B/C<fcel/>300 Hm<fcel/>160 Hm<fcel/>418<nl/><fcel/>● P6 Sentiero Osvaldo Orsi<fcel/>1,5<fcel/>5½ Std.<fcel/>A/B, I-<fcel/>1140 Hm<fcel/>120 Hm<fcel/>421<nl/><fcel/>● P7 Sentiero attrezzato Felice Spellini<fcel/>1,8<fcel/>4-5 Std.<fcel/>C<fcel/>450 Hm<fcel/>280 Hm<fcel/>422<nl/><fcel/>● P8 Sentiero Alfredo Benini<fcel/>1,7<fcel/>4 Std.<fcel/>B<fcel/>650 Hm<fcel/>360 Hm<fcel/>424<nl/><fcel/>● P9 Sentiero Bocchette Alte (O. Detassis)<fcel/>2,6<fcel/>6 Std.<fcel/>C<fcel/>860 Hm<fcel/>490 Hm<fcel/>428<nl/><fcel/>● P10 Via delle Bocchette Centrale<fcel/>2,3<fcel/>4-5 Std.<fcel/>B<fcel/>820 Hm<fcel/>150 Hm<fcel/>432<nl/><fcel/>● P11 Sent. Brentari/Sent. del Cege<fcel/>2,6<fcel/>5-7 Std.<fcel/>C<fcel/>750 Hm<fcel/>200 Hm<fcel/>436<nl/><fcel/>● P12 Via Ferrata Ettore Castiglioni<fcel/>1,6<fcel/>2½ Std.<fcel/>C<fcel/>450 Hm<fcel/>160 Hm<fcel/>440<nl/><fcel/>● P13 Ferrata Artpinistico delle Niere<fcel/>1,3<fcel/>2 Std.<fcel/>B/C<fcel/>230 Hm<fcel/>200 Hm<fcel/>442<nl/><fcel/>● P14 Via ferrata delle Aquile<fcel/>2,0<fcel/>2¾ Std.<fcel/>C/D, Var. E<fcel/>200 Hm<fcel/>150 Hm<fcel/>446<nl/><fcel/>⏩ Sentiero dei Fiori - Adamello<fcel/>2,2<fcel/>5¼ Std.<fcel/>A/B, I- (B/C)<fcel/>760 Hm<fcel/>250 Hm<fcel/>App<nl/><fcel/><![CDATA[⏩ Ferrata Corna dell'Capre - Iseo See]]><fcel/>2,0<fcel/>2 Std.<fcel/>C/D<fcel/>210 Hm<fcel/>200 Hm<fcel/>App<nl/><fcel/>⏩ Ferrata Corna del Bene - Iseo See<fcel/>2,0<fcel/>4¼ Std.<fcel/>C/D<fcel/>1010 Hm<fcel/>160 Hm<fcel/>App<nl/></table></doclang>",
+   "text": "P Brentagruppe 1,4 3 Std. A/B 400 Hm 100 Hm 410\n● P1 Sentiero Gustavo Vidi 1,4 3 Std. A/B 400 Hm 100 Hm 412\n● P2 Sentiero delle Palette 2,0 8 Std. A/B 400 Hm 100 Hm\n● P3 Sentiero Claudio Costanzi 2,8 10½ Std. B/C, I 1500 Hm 1000 Hm 414\n● P4 Sentiero di Val Gelada 1,7 6½ Std. B/C 420 Hm 100 Hm 417\n● P5 Sentiero SOSAT 1,6 3 Std. B/C 300 Hm 160 Hm 418\n● P6 Sentiero Osvaldo Orsi 1,5 5½ Std. A/B, I- 1140 Hm 120 Hm 421\n● P7 Sentiero attrezzato Felice Spellini 1,8 4-5 Std. C 450 Hm 280 Hm 422\n● P8 Sentiero Alfredo Benini 1,7 4 Std. B 650 Hm 360 Hm 424\n● P9 Sentiero Bocchette Alte (O. Detassis) 2,6 6 Std. C 860 Hm 490 Hm 428\n● P10 Via delle Bocchette Centrale 2,3 4-5 Std. B 820 Hm 150 Hm 432\n● P11 Sent. Brentari/Sent. del Cege 2,6 5-7 Std. C 750 Hm 200 Hm 436\n● P12 Via Ferrata Ettore Castiglioni 1,6 2½ Std. C 450 Hm 160 Hm 440\n● P13 Ferrata Artpinistico delle Niere 1,3 2 Std. B/C 230 Hm 200 Hm 442\n● P14 Via ferrata delle Aquile 2,0 2¾ Std. C/D, Var. E 200 Hm 150 Hm 446\n⏩ Sentiero dei Fiori - Adamello 2,2 5¼ Std. A/B, I- (B/C) 760 Hm 250 Hm App\n2,0 2 Std. C/D 210 Hm 200 Hm App\n⏩ Ferrata Corna del Bene - Iseo See 2,0 4¼ Std. C/D 1010 Hm 160 Hm App",
+   "seconds": 17.7,
+   "new_tokens": 654
+  }
+ },
+ "page_004__right__b016": {
+  "full": {
+   "raw": "<doclang><table><location value=\"0\"/><location value=\"0\"/><location value=\"511\"/><location value=\"511\"/><fcel/>Q1 Via ferrata Rino Pisetta<fcel/>2,5<fcel/>5 Std.<fcel/>E<fcel/>715 Hm<fcel/>430 Hm<fcel/>452<nl/><fcel/>Q2 Via ferrata Ernesto Che Guevara<fcel/>2,6<fcel/>7½ Std.<fcel/>C, I-<fcel/>1400 Hm<fcel/>1200 Hm<fcel/>456<nl/><fcel/>Q3 Via ferrata Giulio Segata<fcel/>1,5<fcel/>3½ Std.<fcel/>E<fcel/>600 Hm<fcel/>80 Hm<fcel/>460<nl/><fcel/>Q4 Via ferrata Rio Sallagoni<fcel/>1,5<fcel/>2 Std.<fcel/>C<fcel/>200 Hm<fcel/>180 Hm<fcel/>462<nl/><fcel/>Q5 Sentiero attrezzato Colodri<fcel/>1,2<fcel/>2¼ Std.<fcel/>B/C<fcel/>310 Hm<fcel/>190 Hm<fcel/>466<nl/><fcel/><![CDATA[Q6 Sentiero Scaloni /Sent. dell' Anglone]]><fcel/>1,1<fcel/>3½ Std.<fcel/>A/B<fcel/>390 Hm<fcel/>250 Hm<fcel/>469<nl/><fcel/><![CDATA[Q7 Via dell' Amicizia]]><fcel/>2,0<fcel/>6 Std.<fcel/>B/C, I-<fcel/>1220 Hm<fcel/>640 Hm<fcel/>470<nl/></table></doclang>",
+   "text": "Q1 Via ferrata Rino Pisetta 2,5 5 Std. E 715 Hm 430 Hm 452\nQ2 Via ferrata Ernesto Che Guevara 2,6 7½ Std. C, I- 1400 Hm 1200 Hm 456\nQ3 Via ferrata Giulio Segata 1,5 3½ Std. E 600 Hm 80 Hm 460\nQ4 Via ferrata Rio Sallagoni 1,5 2 Std. C 200 Hm 180 Hm 462\nQ5 Sentiero attrezzato Colodri 1,2 2¼ Std. B/C 310 Hm 190 Hm 466\n1,1 3½ Std. A/B 390 Hm 250 Hm 469\n2,0 6 Std. B/C, I- 1220 Hm 640 Hm 470",
+   "seconds": 6.9,
+   "new_tokens": 258
+  },
+  "ocr": {
+   "raw": "<doclang></doclang>",
+   "text": "",
+   "seconds": 0.2,
+   "new_tokens": 3
+  },
+  "table": {
+   "raw": "<doclang><table><fcel/>Q1 Via ferrata Rino Pisetta<fcel/>2,5<fcel/>5 Std.<fcel/>E<fcel/>715 Hm<fcel/>430 Hm<fcel/>452<nl/><fcel/>Q2 Via ferrata Ernesto Che Guevara<fcel/>2,6<fcel/>7½ Std.<fcel/>C, I-<fcel/>1400 Hm<fcel/>1200 Hm<fcel/>456<nl/><fcel/>Q3 Via ferrata Giulio Segata<fcel/>1,5<fcel/>3½ Std.<fcel/>E<fcel/>600 Hm<fcel/>80 Hm<fcel/>460<nl/><fcel/>Q4 Via ferrata Rio Sallagoni<fcel/>1,5<fcel/>2 Std.<fcel/>C<fcel/>200 Hm<fcel/>180 Hm<fcel/>462<nl/><fcel/>Q5 Sentiero attrezzato Colodri<fcel/>1,2<fcel/>2¼ Std.<fcel/>B/C<fcel/>310 Hm<fcel/>190 Hm<fcel/>466<nl/><fcel/><![CDATA[Q6 Sentiero Scaloni /Sent. dell' Anglone]]><fcel/>1,1<fcel/>3½ Std.<fcel/>A/B<fcel/>390 Hm<fcel/>250 Hm<fcel/>469<nl/><fcel/><![CDATA[Q7 Via dell' Amicizia]]><fcel/>2,0<fcel/>6 Std.<fcel/>B/C, I-<fcel/>1220 Hm<fcel/>640 Hm<fcel/>470<nl/></table></doclang>",
+   "text": "Q1 Via ferrata Rino Pisetta 2,5 5 Std. E 715 Hm 430 Hm 452\nQ2 Via ferrata Ernesto Che Guevara 2,6 7½ Std. C, I- 1400 Hm 1200 Hm 456\nQ3 Via ferrata Giulio Segata 1,5 3½ Std. E 600 Hm 80 Hm 460\nQ4 Via ferrata Rio Sallagoni 1,5 2 Std. C 200 Hm 180 Hm 462\nQ5 Sentiero attrezzato Colodri 1,2 2¼ Std. B/C 310 Hm 190 Hm 466\n1,1 3½ Std. A/B 390 Hm 250 Hm 469\n2,0 6 Std. B/C, I- 1220 Hm 640 Hm 470",
+   "seconds": 7.0,
+   "new_tokens": 254
+  }
+ },
+ "page_005__left__b001": {
+  "full": {
+   "raw": "<doclang><table><location value=\"18\"/><location value=\"16\"/><location value=\"495\"/><location value=\"491\"/><ched/>Tourenübersicht Klettersteige<ecel/><ecel/><ched/>Diff.<ched/>Hm<ched/>↑<ched/>Seite/ Page<nl/><fcel/>Q Gardaseeberge<lcel/><lcel/><lcel/><lcel/><lcel/><nl/><fcel/>◆ Q8 Via ferrata Susati<fcel/>1,2<fcel/>5¼ Std.<fcel/>B<fcel/>400 Hm<fcel/>150 Hm<fcel/>474<nl/><fcel/>◆ Q8 Via ferrata Foletti<fcel/>1,0<fcel/>5¼ Std.<fcel/>B<fcel/>100 Hm<fcel/>60 Hm<fcel/>474<nl/><fcel/>◆ Q8 Sent. dei Camminamenti<fcel/>1,0<fcel/>5¼ Std.<fcel/>A/B<fcel/>850 Hm<fcel/>200 Hm<fcel/>474<nl/><fcel/>◆ Q8 Sent. delle Laste<fcel/>1,0<fcel/>5 Std.<fcel/>A/B<fcel/>400 Hm<fcel/>130 Hm<fcel/>474<nl/><fcel/>◆ Q9 Sentiero Contrabbandieri<fcel/>2,5<fcel/>3 Std.<fcel/>C/D<fcel/>450 Hm<fcel/>100 Hm<fcel/>478<nl/><fcel/>◆ Q10 Ferrata Signora delle Acque<fcel/>1,4<fcel/>2½ Std.<fcel/>C<fcel/>390 Hm<fcel/>140 Hm<fcel/>482<nl/><fcel/>◆ Q11 Ferrata Ottorino Marangoni<fcel/>1,8<fcel/>3½ Std.<fcel/>C/D, 2+<fcel/>510 Hm<fcel/>210 Hm<fcel/>486<nl/><fcel/>◆ Q12 Via ferrata Gerardo Sega<fcel/>2,0<fcel/>3¼ Std.<fcel/>B/C, 1<fcel/>700 Hm<fcel/>360 Hm<fcel/>490<nl/><fcel/>◆ Q13 Ferrata delle Taccole<fcel/>2,2<fcel/>3¼ Std.<fcel/>C/D<fcel/>860 Hm<fcel/>135 Hm<fcel/>494<nl/><fcel/>◆ Q14 Ferrata Sasse<fcel/>1,5<fcel/>2½ Std.<fcel/>B/C<fcel/>250 Hm<fcel/>150 Hm<fcel/>496<nl/><fcel/>◆ Q15 Ferrata Fregio und Ginestre<fcel/>1,7<fcel/>1¼ Std.<fcel/>D<fcel/>270 Hm<fcel/>140 Hm<fcel/>499<nl/><fcel/>◆ Q16 Ferrata Crench<fcel/>1,4<fcel/>2 Std.<fcel/>C/D<fcel/>300 Hm<fcel/>180 Hm<fcel/>502<nl/><fcel/>◆ Q17 Ferrata Casto - Klettersteigpark<fcel/>1,3<fcel/>3¼ Std.<fcel/>B bis F<fcel/>200 Hm<fcel/>70 Hm<fcel/>504<nl/><fcel/>◆ Q18 Ferrata Caspai<fcel/>2,2<fcel/>4¼ Std.<fcel/>D/E<fcel/>720 Hm<fcel/>360 Hm<fcel/>506<nl/><fcel/>◆ Q19 Ferrata Nasego<fcel/>2,0<fcel/>3½ Std.<fcel/>D<fcel/>580 Hm<fcel/>430 Hm<fcel/>509<nl/><fcel/>◆ Ferrata della Spigolo Bandiera<fcel/>1,4<fcel/>4 Std.<fcel/>C/D<fcel/>710 Hm<fcel/>60 Hm<fcel/>App<nl/></table></doclang>",
+   "text": "Tourenübersicht Klettersteige Diff. Hm ↑ Seite/ Page\nQ Gardaseeberge\n◆ Q8 Via ferrata Susati 1,2 5¼ Std. B 400 Hm 150 Hm 474\n◆ Q8 Via ferrata Foletti 1,0 5¼ Std. B 100 Hm 60 Hm 474\n◆ Q8 Sent. dei Camminamenti 1,0 5¼ Std. A/B 850 Hm 200 Hm 474\n◆ Q8 Sent. delle Laste 1,0 5 Std. A/B 400 Hm 130 Hm 474\n◆ Q9 Sentiero Contrabbandieri 2,5 3 Std. C/D 450 Hm 100 Hm 478\n◆ Q10 Ferrata Signora delle Acque 1,4 2½ Std. C 390 Hm 140 Hm 482\n◆ Q11 Ferrata Ottorino Marangoni 1,8 3½ Std. C/D, 2+ 510 Hm 210 Hm 486\n◆ Q12 Via ferrata Gerardo Sega 2,0 3¼ Std. B/C, 1 700 Hm 360 Hm 490\n◆ Q13 Ferrata delle Taccole 2,2 3¼ Std. C/D 860 Hm 135 Hm 494\n◆ Q14 Ferrata Sasse 1,5 2½ Std. B/C 250 Hm 150 Hm 496\n◆ Q15 Ferrata Fregio und Ginestre 1,7 1¼ Std. D 270 Hm 140 Hm 499\n◆ Q16 Ferrata Crench 1,4 2 Std. C/D 300 Hm 180 Hm 502\n◆ Q17 Ferrata Casto - Klettersteigpark 1,3 3¼ Std. B bis F 200 Hm 70 Hm 504\n◆ Q18 Ferrata Caspai 2,2 4¼ Std. D/E 720 Hm 360 Hm 506\n◆ Q19 Ferrata Nasego 2,0 3½ Std. D 580 Hm 430 Hm 509\n◆ Ferrata della Spigolo Bandiera 1,4 4 Std. C/D 710 Hm 60 Hm App",
+   "seconds": 16.2,
+   "new_tokens": 602
+  },
+  "ocr": {
+   "raw": "<doclang></doclang>",
+   "text": "",
+   "seconds": 0.9,
+   "new_tokens": 3
+  },
+  "table": {
+   "raw": "<doclang><table><ched/>Tourenübersicht Klettersteige<ecel/><ecel/><ched/>Diff.<ched/>Hm<ched/>↑<ched/>Seite/ Page<nl/><fcel/>Q Gardaseeberge<lcel/><lcel/><lcel/><lcel/><lcel/><nl/><fcel/>◆ Q8 Via ferrata Susati<fcel/>1,2<fcel/>5¼ Std.<fcel/>B<fcel/>400 Hm<fcel/>150 Hm<fcel/>474<nl/><fcel/>◆ Q8 Via ferrata Foletti<fcel/>1,0<fcel/>5¼ Std.<fcel/>B<fcel/>100 Hm<fcel/>60 Hm<fcel/>474<nl/><fcel/>◆ Q8 Sent. dei Camminamenti<fcel/>1,0<fcel/>5¼ Std.<fcel/>A/B<fcel/>850 Hm<fcel/>200 Hm<fcel/>474<nl/><fcel/>◆ Q8 Sent. delle Laste<fcel/>1,0<fcel/>5 Std.<fcel/>A/B<fcel/>400 Hm<fcel/>130 Hm<fcel/>474<nl/><fcel/>◆ Q9 Sentiero Contrabbandieri<fcel/>2,5<fcel/>3 Std.<fcel/>C/D<fcel/>450 Hm<fcel/>100 Hm<fcel/>478<nl/><fcel/>◆ Q10 Ferrata Signora delle Acque<fcel/>1,4<fcel/>2½ Std.<fcel/>C<fcel/>390 Hm<fcel/>140 Hm<fcel/>482<nl/><fcel/>◆ Q11 Ferrata Ottorino Marangoni<fcel/>1,8<fcel/>3½ Std.<fcel/>C/D, 2+<fcel/>510 Hm<fcel/>210 Hm<fcel/>486<nl/><fcel/>◆ Q12 Via ferrata Gerardo Sega<fcel/>2,0<fcel/>3¼ Std.<fcel/>B/C, 1<fcel/>700 Hm<fcel/>360 Hm<fcel/>490<nl/><fcel/>◆ Q13 Ferrata delle Taccole<fcel/>2,2<fcel/>3¼ Std.<fcel/>C/D<fcel/>860 Hm<fcel/>135 Hm<fcel/>494<nl/><fcel/>◆ Q14 Ferrata Sasse<fcel/>1,5<fcel/>2½ Std.<fcel/>B/C<fcel/>250 Hm<fcel/>150 Hm<fcel/>496<nl/><fcel/>◆ Q15 Ferrata Fregio und Ginestre<fcel/>1,7<fcel/>1¼ Std.<fcel/>D<fcel/>270 Hm<fcel/>140 Hm<fcel/>499<nl/><fcel/>◆ Q16 Ferrata Crench<fcel/>1,4<fcel/>2 Std.<fcel/>C/D<fcel/>300 Hm<fcel/>180 Hm<fcel/>502<nl/><fcel/>◆ Q17 Ferrata Casto - Klettersteigpark<fcel/>1,3<fcel/>3¼ Std.<fcel/>B bis F<fcel/>200 Hm<fcel/>70 Hm<fcel/>504<nl/><fcel/>◆ Q18 Ferrata Caspai<fcel/>2,2<fcel/>4¼ Std.<fcel/>D/E<fcel/>720 Hm<fcel/>360 Hm<fcel/>506<nl/><fcel/>◆ Q19 Ferrata Nasego<fcel/>2,0<fcel/>3½ Std.<fcel/>D<fcel/>580 Hm<fcel/>430 Hm<fcel/>509<nl/><fcel/>◆ Ferrata della Spigolo Bandiera<fcel/>1,4<fcel/>4 Std.<fcel/>C/D<fcel/>710 Hm<fcel/>60 Hm<fcel/>App<nl/></table></doclang>",
+   "text": "Tourenübersicht Klettersteige Diff. Hm ↑ Seite/ Page\nQ Gardaseeberge\n◆ Q8 Via ferrata Susati 1,2 5¼ Std. B 400 Hm 150 Hm 474\n◆ Q8 Via ferrata Foletti 1,0 5¼ Std. B 100 Hm 60 Hm 474\n◆ Q8 Sent. dei Camminamenti 1,0 5¼ Std. A/B 850 Hm 200 Hm 474\n◆ Q8 Sent. delle Laste 1,0 5 Std. A/B 400 Hm 130 Hm 474\n◆ Q9 Sentiero Contrabbandieri 2,5 3 Std. C/D 450 Hm 100 Hm 478\n◆ Q10 Ferrata Signora delle Acque 1,4 2½ Std. C 390 Hm 140 Hm 482\n◆ Q11 Ferrata Ottorino Marangoni 1,8 3½ Std. C/D, 2+ 510 Hm 210 Hm 486\n◆ Q12 Via ferrata Gerardo Sega 2,0 3¼ Std. B/C, 1 700 Hm 360 Hm 490\n◆ Q13 Ferrata delle Taccole 2,2 3¼ Std. C/D 860 Hm 135 Hm 494\n◆ Q14 Ferrata Sasse 1,5 2½ Std. B/C 250 Hm 150 Hm 496\n◆ Q15 Ferrata Fregio und Ginestre 1,7 1¼ Std. D 270 Hm 140 Hm 499\n◆ Q16 Ferrata Crench 1,4 2 Std. C/D 300 Hm 180 Hm 502\n◆ Q17 Ferrata Casto - Klettersteigpark 1,3 3¼ Std. B bis F 200 Hm 70 Hm 504\n◆ Q18 Ferrata Caspai 2,2 4¼ Std. D/E 720 Hm 360 Hm 506\n◆ Q19 Ferrata Nasego 2,0 3½ Std. D 580 Hm 430 Hm 509\n◆ Ferrata della Spigolo Bandiera 1,4 4 Std. C/D 710 Hm 60 Hm App",
+   "seconds": 16.3,
+   "new_tokens": 598
+  }
+ },
+ "page_016__right__b014": {
+  "full": {
+   "raw": "<doclang><table><location value=\"0\"/><location value=\"0\"/><location value=\"511\"/><location value=\"511\"/><ched/>Deutsch<ched/>English<ched/>Italiano<nl/><fcel/>Kuppe<fcel/>notch<fcel/>calotta<nl/><fcel/>Lager<fcel/>camp<fcel/>camp<nl/><fcel/>Lampe<fcel/>lamp<fcel/>lampada<nl/><fcel/>Landkarte<fcel/>map<fcel/>carta topografica<nl/><fcel/>Lawine<fcel/>avalanche<fcel/>valanga<nl/><fcel/>leicht<fcel/>easy<fcel/>facile<nl/><fcel/>links<fcel/>on the left<fcel/>sulla sinistra<nl/><fcel/>markiert<fcel/>marked<fcel/>segnato<nl/><fcel/>Markierung<fcel/>mark<fcel/>marcatura<nl/><fcel/>mäßig schwierig<fcel/>moderate<fcel/>poco difficile<nl/><fcel/>Mulde<fcel/>basin<fcel/>tonca<nl/><fcel/>Mure<fcel/>mudflow<fcel/>hrana di disgredazione<nl/><fcel/>Nacht<fcel/>night<fcel/>notte<nl/><fcel/>Nadel<fcel/>needle<fcel/>ago, guglia<nl/><fcel/>nass<fcel/>wet<fcel/>bagnato<nl/><fcel/>Nebel<fcel/>foz, mist<fcel/>nebbia<nl/><fcel/>Nische<fcel/>niche<fcel/>nicchia<nl/><fcel/>Norden<fcel/>north<fcel/>nord<nl/><fcel/>Notausstieg<fcel/>escape<fcel/>via di fuga<nl/><fcel/>Notsignal<fcel/>signal of distress<fcel/>segnale di soccorso<nl/><fcel/>Orientierung<fcel/>orientation<fcel/>orientamento<nl/><fcel/>Osten<fcel/>east<fcel/>est<nl/><fcel/>parallel<fcel/>parallel<fcel/>parallelo<nl/><fcel/>Pass<fcel/>pass<fcel/>passo, colle<nl/><fcel/>Pfad<fcel/>path<fcel/>sentiero<nl/><fcel/>Pfeiler<fcel/>rock pillar<fcel/>pilastro<nl/><fcel/>Pickel<fcel/>ice axe<fcel/>piccozza<nl/><fcel/>Platte<fcel/>slab<fcel/>placca<nl/><fcel/>Quergang, Querung<fcel/>traverse<fcel/>travenata<nl/><fcel/>Rampe<fcel/>ramp<fcel/>rampa<nl/><fcel/>Rand<fcel/>edge<fcel/>bordo<nl/><fcel/>Randkluft<fcel/>rimaye, schrund<fcel/>crepaccio terminale<nl/><fcel/>rechts<fcel/>to the right<fcel/>sulla destra<nl/><fcel/>Regen<fcel/>rain<fcel/>pioggia<nl/><fcel/>Richtung<fcel/>direction<fcel/>direzione<nl/><fcel/>Ainne<fcel/>channel, groove, gutter<fcel/>canale, canalone, gola<nl/><fcel/>Riss<fcel/>crack<fcel/>lessura<nl/><fcel/>Route<fcel/>route<fcel/>via<nl/><fcel/>Sattel<fcel/>saddle, col<fcel/>sella<nl/><fcel/>Scharte<fcel/>gap<fcel/>lorcella<nl/><fcel/>Schi<fcel/>ski<fcel/>sici<nl/><fcel/>Schilift<fcel/>ski lift<fcel/>scovia<nl/><fcel/>Schlucht<fcel/>gorge, ravine<fcel/>gola<nl/><fcel/>Schlüsselstelle<fcel/>key to climb<fcel/>punto chiave<nl/><fcel/>Schnee<fcel/>snow<fcel/>neve<nl/><fcel/>Schneefeld<fcel/>snow field<fcel/>superficie innervata<nl/><fcel/>Schrofen<fcel/>broken rocks<fcel/>gradoni<nl/><fcel/>Schulter<fcel/>shoulder<fcel/>spalla<nl/><fcel/>Schutt<fcel/>scree<fcel/>detrito<nl/><fcel/>Schuttrinne<fcel/>gully filled with scree<fcel/>canalone detrito<nl/><fcel/>Schutzhütte<fcel/>shelter, mountain hut<fcel/>rhujo, cananna<nl/><fcel/>schwierig<fcel/>difficult<fcel/>difficile<nl/><fcel/>Schwierigkeit<fcel/>difficulty, hardness<fcel/>difficola<nl/><fcel/>Schwierigkeitsgrade<fcel/>Grade of difficulty<fcel/>scala delle difficoltà<nl/><fcel/>See<fcel/>lake<fcel/>lago<nl/><fcel/>sehr schwierig<fcel/>very difficult<fcel/>molto difficile<nl/><fcel/>Seil<fcel/>rope<fcel/>orda<nl/><fcel/>Seilbahn<fcel/>cable-car<fcel/>huniva<nl/><fcel/>Selbstsicherung<fcel/>sell-securing<fcel/>autoassikurazione<nl/><fcel/>senkrecht<fcel/>vertical<fcel/>vericale<nl/><fcel/>Sessellit<fcel/>chairlift<fcel/>seggiovia<nl/><fcel/>Sicherung<fcel/>securing<fcel/>assicurazione<nl/><fcel/>Sommer<fcel/>summer<fcel/>estate<nl/><fcel/>Spalt, Russ<fcel/>split, fissure<fcel/>fessura<nl/><fcel/>Spalte<fcel/>crevasse<fcel/>crepaccio<nl/><fcel/>Stahlseil<fcel/>iron rope<fcel/>cavo (mettalico)<nl/><fcel/>Steig<fcel/>path<fcel/>sentiero<nl/><fcel/>Steigeisen<fcel/>crampons<fcel/>rampone<nl/><fcel/>Steigung<fcel/>gradient<fcel/>salita<nl/><fcel/>steil<fcel/>steep<fcel/>ripido<nl/><fcel/>Stein<fcel/>stone<fcel/>sasso, pietra<nl/><fcel/>Stein<fcel/>cairn<fcel/>ometto di pietre<nl/><fcel/>Steinschlag<fcel/>rockfall<fcel/>caduta sassi<nl/><fcel/>Stirnlampe<fcel/>head lamp<fcel/>lampada frontale<nl/><fcel/>Süden<fcel/>south<fcel/>sud<nl/><fcel/>Tal<fcel/>valley<fcel/>valle<nl/><fcel/>Tour<fcel/>trip, tour<fcel/>via giro<nl/><fcel/>Tunnel<fcel/>tunnel<fcel/>galleria<nl/><fcel/>Überhang<fcel/>overhang<fcel/>strapiombo<nl/><fcel/>Überschreitung<fcel/>crossing<fcel/>traversa<nl/></table></doclang>",
+   "text": "Deutsch English Italiano\nKuppe notch calotta\nLager camp camp\nLampe lamp lampada\nLandkarte map carta topografica\nLawine avalanche valanga\nleicht easy facile\nlinks on the left sulla sinistra\nmarkiert marked segnato\nMarkierung mark marcatura\nmäßig schwierig moderate poco difficile\nMulde basin tonca\nMure mudflow hrana di disgredazione\nNacht night notte\nNadel needle ago, guglia\nnass wet bagnato\nNebel foz, mist nebbia\nNische niche nicchia\nNorden north nord\nNotausstieg escape via di fuga\nNotsignal signal of distress segnale di soccorso\nOrientierung orientation orientamento\nOsten east est\nparallel parallel parallelo\nPass pass passo, colle\nPfad path sentiero\nPfeiler rock pillar pilastro\nPickel ice axe piccozza\nPlatte slab placca\nQuergang, Querung traverse travenata\nRampe ramp rampa\nRand edge bordo\nRandkluft rimaye, schrund crepaccio terminale\nrechts to the right sulla destra\nRegen rain pioggia\nRichtung direction direzione\nAinne channel, groove, gutter canale, canalone, gola\nRiss crack lessura\nRoute route via\nSattel saddle, col sella\nScharte gap lorcella\nSchi ski sici\nSchilift ski lift scovia\nSchlucht gorge, ravine gola\nSchlüsselstelle key to climb punto chiave\nSchnee snow neve\nSchneefeld snow field superficie innervata\nSchrofen broken rocks gradoni\nSchulter shoulder spalla\nSchutt scree detrito\nSchuttrinne gully filled with scree canalone detrito\nSchutzhütte shelter, mountain hut rhujo, cananna\nschwierig difficult difficile\nSchwierigkeit difficulty, hardness difficola\nSchwierigkeitsgrade Grade of difficulty scala delle difficoltà\nSee lake lago\nsehr schwierig very difficult molto difficile\nSeil rope orda\nSeilbahn cable-car huniva\nSelbstsicherung sell-securing autoassikurazione\nsenkrecht vertical vericale\nSessellit chairlift seggiovia\nSicherung securing assicurazione\nSommer summer estate\nSpalt, Russ split, fissure fessura\nSpalte crevasse crepaccio\nStahlseil iron rope cavo (mettalico)\nSteig path sentiero\nSteigeisen crampons rampone\nSteigung gradient salita\nsteil steep ripido\nStein stone sasso, pietra\nStein cairn ometto di pietre\nSteinschlag rockfall caduta sassi\nStirnlampe head lamp lampada frontale\nSüden south sud\nTal valley valle\nTour trip, tour via giro\nTunnel tunnel galleria\nÜberhang overhang strapiombo\nÜberschreitung crossing traversa",
+   "seconds": 26.7,
+   "new_tokens": 987
+  },
+  "ocr": {
+   "raw": "<doclang></doclang>",
+   "text": "",
+   "seconds": 1.2,
+   "new_tokens": 3
+  },
+  "table": {
+   "raw": "<doclang><table><ched/>Deutsch<ched/>English<ched/>Italiano<nl/><fcel/>Kuppe<fcel/>notch<fcel/>calotta<nl/><fcel/>Lager<fcel/>camp<fcel/>camp<nl/><fcel/>Lampe<fcel/>lamp<fcel/>lampada<nl/><fcel/>Landkarte<fcel/>map<fcel/>carta topografica<nl/><fcel/>Lawine<fcel/>avalanche<fcel/>valanga<nl/><fcel/>leicht<fcel/>easy<fcel/>facile<nl/><fcel/>links<fcel/>on the left<fcel/>sulla sinistra<nl/><fcel/>markiert<fcel/>marked<fcel/>segnato<nl/><fcel/>Markierung<fcel/>mark<fcel/>marcatura<nl/><fcel/>mäßig schwierig<fcel/>moderate<fcel/>poco difficile<nl/><fcel/>Mulde<fcel/>basin<fcel/>tonca<nl/><fcel/>Mure<fcel/>mudflow<fcel/>hrana di disgredazione<nl/><fcel/>Nacht<fcel/>night<fcel/>notte<nl/><fcel/>Nadel<fcel/>needle<fcel/>ago, guglia<nl/><fcel/>nass<fcel/>wet<fcel/>bagnato<nl/><fcel/>Nebel<fcel/>foz, mist<fcel/>nebbia<nl/><fcel/>Nische<fcel/>niche<fcel/>nicchia<nl/><fcel/>Norden<fcel/>north<fcel/>nord<nl/><fcel/>Notausstieg<fcel/>escape<fcel/>yria di fuga<nl/><fcel/>Notsignal<fcel/>signal of distress<fcel/>segnale di soccorso<nl/><fcel/>Orientierung<fcel/>orientation<fcel/>orientamento<nl/><fcel/>Osten<fcel/>east<fcel/>est<nl/><fcel/>parallel<fcel/>parallel<fcel/>parallelo<nl/><fcel/>Pass<fcel/>pass<fcel/>passo, colle<nl/><fcel/>Pfad<fcel/>path<fcel/>sentiero<nl/><fcel/>Pfeiler<fcel/>rock pillar<fcel/>pilastro<nl/><fcel/>Pickel<fcel/>ice axe<fcel/>piccozza<nl/><fcel/>Platte<fcel/>slab<fcel/>placca<nl/><fcel/>Quergang, Querung<fcel/>traverse<fcel/>travenata<nl/><fcel/>Rampe<fcel/>ramp<fcel/>rampa<nl/><fcel/>Rand<fcel/>edge<fcel/>bordo<nl/><fcel/>Randkluft<fcel/>rimaye, schrund<fcel/>crepaccio terminale<nl/><fcel/>rechts<fcel/>to the right<fcel/>sulla destra<nl/><fcel/>Regen<fcel/>rain<fcel/>pioggia<nl/><fcel/>Richtung<fcel/>direction<fcel/>direzione<nl/><fcel/>Ainne<fcel/>channel, groove, gutter<fcel/>canale, canalone, gola<nl/><fcel/>Riss<fcel/>crack<fcel/>lessura<nl/><fcel/>Route<fcel/>route<fcel/>yia<nl/><fcel/>Sattel<fcel/>saddle, col<fcel/>sella<nl/><fcel/>Scharte<fcel/>gap<fcel/>lorcella<nl/><fcel/>Schi<fcel/>ski<fcel/>sici<nl/><fcel/>Schilift<fcel/>ski lift<fcel/>scovia<nl/><fcel/>Schlucht<fcel/>gorge, ravine<fcel/>gola<nl/><fcel/>Schlüsselstelle<fcel/>key to climb<fcel/>punto chiave<nl/><fcel/>Schnee<fcel/>snow<fcel/>neve<nl/><fcel/>Schneefeld<fcel/>snow field<fcel/>superficie innervata<nl/><fcel/>Schrofen<fcel/>broken rocks<fcel/>gradoni<nl/><fcel/>Schulter<fcel/>shoulder<fcel/>spalla<nl/><fcel/>Schutt<fcel/>scree<fcel/>detrito<nl/><fcel/>Schuttrinne<fcel/>gully filled with scree<fcel/>canalone detrito<nl/><fcel/>Schutzhütte<fcel/>shelter, mountain hut<fcel/>righio, cananna<nl/><fcel/>schwierig<fcel/>difficult<fcel/>difficile<nl/><fcel/>Schwierigkeit<fcel/>difficulty, hardness<fcel/>difficola<nl/><fcel/>Schwierigkeitsgrade<fcel/>Grade of difficulty<fcel/>scala delle difficoltà<nl/><fcel/>See<fcel/>lake<fcel/>lago<nl/><fcel/>sehr schwierig<fcel/>very difficult<fcel/>molto difficile<nl/><fcel/>Seil<fcel/>rope<fcel/>orda<nl/><fcel/>Seilbahn<fcel/>cable-car<fcel/>huniva<nl/><fcel/>Selbstsicherung<fcel/>sell-securing<fcel/>autoassikurazione<nl/><fcel/>senkrecht<fcel/>vertical<fcel/>vericale<nl/><fcel/>Sessellit<fcel/>chairlift<fcel/>seggiovia<nl/><fcel/>Sicherung<fcel/>securing<fcel/>assicurazione<nl/><fcel/>Sommer<fcel/>summer<fcel/>estate<nl/><fcel/>Spalt, Russ<fcel/>split, fissure<fcel/>fessura<nl/><fcel/>Spalte<fcel/>crevasse<fcel/>crepaccio<nl/><fcel/>Stahlseil<fcel/>iron rope<fcel/>cavo (mettalico)<nl/><fcel/>Steig<fcel/>path<fcel/>sentiero<nl/><fcel/>Steigeisen<fcel/>crampons<fcel/>rampone<nl/><fcel/>Steigung<fcel/>gradient<fcel/>salita<nl/><fcel/>steil<fcel/>steep<fcel/>ripido<nl/><fcel/>Stein<fcel/>stone<fcel/>sasso, pietra<nl/><fcel/>Stein<fcel/>cairn<fcel/>ometto di pietre<nl/><fcel/>Steinschlag<fcel/>rockfall<fcel/>caduta sassi<nl/><fcel/>Stirnlampe<fcel/>head lamp<fcel/>lampada frontale<nl/><fcel/>Süden<fcel/>south<fcel/>sud<nl/><fcel/>Tal<fcel/>valley<fcel/>valle<nl/><fcel/>Tour<fcel/>trip, tour<fcel/>via giro<nl/><fcel/>Tunnel<fcel/>tunnel<fcel/>galleria<nl/><fcel/>Überhang<fcel/>overhang<fcel/>strapiombo<nl/><fcel/>Überschreitung<fcel/>crossing<fcel/>traversa<nl/></table></doclang>",
+   "text": "Deutsch English Italiano\nKuppe notch calotta\nLager camp camp\nLampe lamp lampada\nLandkarte map carta topografica\nLawine avalanche valanga\nleicht easy facile\nlinks on the left sulla sinistra\nmarkiert marked segnato\nMarkierung mark marcatura\nmäßig schwierig moderate poco difficile\nMulde basin tonca\nMure mudflow hrana di disgredazione\nNacht night notte\nNadel needle ago, guglia\nnass wet bagnato\nNebel foz, mist nebbia\nNische niche nicchia\nNorden north nord\nNotausstieg escape yria di fuga\nNotsignal signal of distress segnale di soccorso\nOrientierung orientation orientamento\nOsten east est\nparallel parallel parallelo\nPass pass passo, colle\nPfad path sentiero\nPfeiler rock pillar pilastro\nPickel ice axe piccozza\nPlatte slab placca\nQuergang, Querung traverse travenata\nRampe ramp rampa\nRand edge bordo\nRandkluft rimaye, schrund crepaccio terminale\nrechts to the right sulla destra\nRegen rain pioggia\nRichtung direction direzione\nAinne channel, groove, gutter canale, canalone, gola\nRiss crack lessura\nRoute route yia\nSattel saddle, col sella\nScharte gap lorcella\nSchi ski sici\nSchilift ski lift scovia\nSchlucht gorge, ravine gola\nSchlüsselstelle key to climb punto chiave\nSchnee snow neve\nSchneefeld snow field superficie innervata\nSchrofen broken rocks gradoni\nSchulter shoulder spalla\nSchutt scree detrito\nSchuttrinne gully filled with scree canalone detrito\nSchutzhütte shelter, mountain hut righio, cananna\nschwierig difficult difficile\nSchwierigkeit difficulty, hardness difficola\nSchwierigkeitsgrade Grade of difficulty scala delle difficoltà\nSee lake lago\nsehr schwierig very difficult molto difficile\nSeil rope orda\nSeilbahn cable-car huniva\nSelbstsicherung sell-securing autoassikurazione\nsenkrecht vertical vericale\nSessellit chairlift seggiovia\nSicherung securing assicurazione\nSommer summer estate\nSpalt, Russ split, fissure fessura\nSpalte crevasse crepaccio\nStahlseil iron rope cavo (mettalico)\nSteig path sentiero\nSteigeisen crampons rampone\nSteigung gradient salita\nsteil steep ripido\nStein stone sasso, pietra\nStein cairn ometto di pietre\nSteinschlag rockfall caduta sassi\nStirnlampe head lamp lampada frontale\nSüden south sud\nTal valley valle\nTour trip, tour via giro\nTunnel tunnel galleria\nÜberhang overhang strapiombo\nÜberschreitung crossing traversa",
+   "seconds": 26.8,
+   "new_tokens": 985
+  }
+ },
+ "page_016__right__b013": {
+  "full": {
+   "raw": "<doclang><table><location value=\"0\"/><location value=\"0\"/><location value=\"511\"/><location value=\"511\"/><fcel/>clima<fcel/>erba<nl/><fcel/>cresta<fcel/>cresta<nl/><fcel/>cinghia<fcel/>cinghia<nl/><fcel/>chiodo<fcel/>chiodo<nl/><fcel/>casco<fcel/>dislivello<nl/><fcel/>dislivello<fcel/>caverna, grotta<nl/><fcel/>caverna, grotta<fcel/>elicottero<nl/><fcel/>elicottero<fcel/>risugio<nl/><fcel/>dislivello<fcel/>camino<nl/><fcel/>blocco incastrato<fcel/>cresta<nl/><fcel/>spigolo<fcel/>circo<nl/><fcel/>imbragatura<fcel/>carta geografica<nl/><fcel/>arrampicare<fcel/>forra<nl/><fcel/>fittone/fittoni<fcel/>fittone/fittoni<nl/><fcel/>blocco incastrato<fcel/>spigolo<nl/><fcel/>imbragatura<fcel/>circo<nl/><fcel/>arrampicare<fcel/>carta geografica<nl/><fcel/>via ferrata<fcel/>forra<nl/><fcel/>moschettone per via ferrata<ecel/><nl/></table></doclang>",
+   "text": "clima erba\ncresta cresta\ncinghia cinghia\nchiodo chiodo\ncasco dislivello\ndislivello caverna, grotta\ncaverna, grotta elicottero\nelicottero risugio\ndislivello camino\nblocco incastrato cresta\nspigolo circo\nimbragatura carta geografica\narrampicare forra\nfittone/fittoni fittone/fittoni\nblocco incastrato spigolo\nimbragatura circo\narrampicare carta geografica\nvia ferrata forra\nmoschettone per via ferrata",
+   "seconds": 5.4,
+   "new_tokens": 201
+  },
+  "ocr": {
+   "raw": "<doclang></doclang>",
+   "text": "",
+   "seconds": 0.1,
+   "new_tokens": 3
+  }
+ },
+ "page_017__left__b002": {
+  "full": {
+   "raw": "<doclang><text><location value=\"0\"/><location value=\"0\"/><location value=\"511\"/><location value=\"511\"/>The total difficulty of a route consists of the fixed-rape-route difficulty, the rock climbing difficulty (if there are un-secured sections) and the demand of the route. An alpine route at 3000 meters with a long approach and descent and an elevation gain of 1000m is much more difficult than an E grades sport climb (i.e. Costa Ferrata Park) in the valley.</text></doclang>",
+   "text": "The total difficulty of a route consists of the fixed-rape-route difficulty, the rock climbing difficulty (if there are un-secured sections) and the demand of the route. An alpine route at 3000 meters with a long approach and descent and an elevation gain of 1000m is much more difficult than an E grades sport climb (i.e. Costa Ferrata Park) in the valley.",
+   "seconds": 2.8,
+   "new_tokens": 93
+  },
+  "ocr": {
+   "raw": "<doclang><text>The total difficulty of a route consists of the fixed-rape-route difficulty, the rock climbing difficulty (if there are un-secured sections) and the demand of the route. An alpine route at 3000 meters with a long approach and descent and an elevation gain of 1000m is much more difficult than an E grades sport climb (i.e. Costa Ferrata Park) in the valley.</text></doclang>",
+   "text": "The total difficulty of a route consists of the fixed-rape-route difficulty, the rock climbing difficulty (if there are un-secured sections) and the demand of the route. An alpine route at 3000 meters with a long approach and descent and an elevation gain of 1000m is much more difficult than an E grades sport climb (i.e. Costa Ferrata Park) in the valley.",
+   "seconds": 2.7,
+   "new_tokens": 89
+  }
+ },
+ "page_017__left__b007": {
+  "full": {
+   "raw": "<doclang><picture><label value=\"other\"/><layer value=\"background\"/><location value=\"11\"/><location value=\"0\"/><location value=\"501\"/><location value=\"511\"/></picture></doclang>",
+   "text": "",
+   "seconds": 0.5,
+   "new_tokens": 14
+  },
+  "ocr": {
+   "raw": "<doclang><text>English Version Grade of difficulty up securing a exposed sections and some very short ladders. Only inexperienced mountaineers need fixed rope equipment for self-securing. B (moderate): Bier-per rock sections with ropes, agrees and tricky bridges. Also experienced climbers start to belay themselves. An additional rope for kids and absolute beginners is needed. C (difficult): vertical rock sections, even some small overhang. Less agrees and cramps. Bridges require more arm</text></doclang>",
+   "text": "English Version Grade of difficulty up securing a exposed sections and some very short ladders. Only inexperienced mountaineers need fixed rope equipment for self-securing. B (moderate): Bier-per rock sections with ropes, agrees and tricky bridges. Also experienced climbers start to belay themselves. An additional rope for kids and absolute beginners is needed. C (difficult): vertical rock sections, even some small overhang. Less agrees and cramps. Bridges require more arm",
+   "seconds": 2.7,
+   "new_tokens": 101
+  }
+ },
+ "page_018__left__b004": {
+  "full": {
+   "raw": "<doclang><text><location value=\"0\"/><location value=\"0\"/><location value=\"511\"/><location value=\"511\"/><![CDATA[1: Hands needed to go up. For beginners rope belay required. 2: Rock climbing starts. Everybody is belaying. 3: Vertical exposed rock. Hooks for additional pro- tection needed.]]></text></doclang>",
+   "text": "",
+   "seconds": 1.6,
+   "new_tokens": 54
+  },
+  "ocr": {
+   "raw": "<doclang><text><![CDATA[1: Hands needed to go up. For beginners rope belay required. 2: Rock climbing starts. Everybody is belaying. 3: Vertical exposed rock. Hooks for additional pro- tection needed.]]></text></doclang>",
+   "text": "",
+   "seconds": 1.5,
+   "new_tokens": 50
+  }
+ },
+ "page_018__left__b009": {
+  "full": {
+   "raw": "<doclang><text><location value=\"0\"/><location value=\"0\"/><location value=\"511\"/><location value=\"511\"/>Beside the technical difficulties (A-G and climbing grades) this grade (1-3) shows the total seriousness of the climb, consisting of the route length, alpine surround-ing (snow, ice, exposure and altitude), orientation and missing emergency exits.</text></doclang>",
+   "text": "Beside the technical difficulties (A-G and climbing grades) this grade (1-3) shows the total seriousness of the climb, consisting of the route length, alpine surround-ing (snow, ice, exposure and altitude), orientation and missing emergency exits.",
+   "seconds": 1.8,
+   "new_tokens": 63
+  },
+  "ocr": {
+   "raw": "<doclang><text>Beside the technical difficulties (A-G and climbing grades) this grade (1-3) shows the total seriousness of the climb, consisting of the route length, alpine surrounding (snow, ice, exposure and altitude), orientation and missing emergency exits.</text></doclang>",
+   "text": "Beside the technical difficulties (A-G and climbing grades) this grade (1-3) shows the total seriousness of the climb, consisting of the route length, alpine surrounding (snow, ice, exposure and altitude), orientation and missing emergency exits.",
+   "seconds": 1.5,
+   "new_tokens": 57
+  }
+ },
+ "page_019__left__b005": {
+  "full": {
+   "raw": "<doclang><text><location value=\"28\"/><location value=\"21\"/><location value=\"228\"/><location value=\"60\"/>Cortina</text><text><location value=\"28\"/><location value=\"69\"/><location value=\"316\"/><location value=\"119\"/><![CDATA[d'Ampezzo]]></text><text><location value=\"28\"/><location value=\"132\"/><location value=\"471\"/><location value=\"182\"/>Web: www.dolomiti.org</text><text><location value=\"28\"/><location value=\"179\"/><location value=\"430\"/><location value=\"227\"/>Fremdenverkehrsamt</text><text><location value=\"28\"/><location value=\"235\"/><location value=\"180\"/><location value=\"273\"/>Cortina</text><text><location value=\"28\"/><location value=\"284\"/><location value=\"252\"/><location value=\"329\"/>Corso Italia</text><text><location value=\"28\"/><location value=\"338\"/><location value=\"488\"/><location value=\"381\"/>Tel. +39 0436 869086</text><text><location value=\"28\"/><location value=\"392\"/><location value=\"403\"/><location value=\"434\"/>Email: infopoint@</text><text><location value=\"28\"/><location value=\"445\"/><location value=\"403\"/><location value=\"488\"/>cortinamarketing.it</text></doclang>",
+   "text": "Cortina\nWeb: www.dolomiti.org\nFremdenverkehrsamt\nCortina\nCorso Italia\nTel. +39 0436 869086\nEmail: infopoint@\ncortinamarketing.it",
+   "seconds": 5.8,
+   "new_tokens": 115
+  },
+  "ocr": {
+   "raw": "<doclang><text><content><![CDATA[Cortina\nd'Ampezzo\nWeb: www.dolomiti.org\nFremdenverkehrsamt\nCortina\nCorso Italia\nTel. +39 0436 869086\nEmail: infopoint@\ncortinamarketing.it]]></content></text></doclang>",
+   "text": "",
+   "seconds": 29.6,
+   "new_tokens": 73
+  }
+ },
+ "page_020__left__b001": {
+  "full": {
+   "raw": "<doclang><picture><label value=\"other\"/><location value=\"5\"/><location value=\"5\"/><location value=\"507\"/><location value=\"507\"/></picture></doclang>",
+   "text": "",
+   "seconds": 0.4,
+   "new_tokens": 11
+  },
+  "ocr": {
+   "raw": "<doclang><text>Gehzeiten/Time Kreuzberg - Einstieg 1 Std. Einstieg - Ausstieg 2 Std. Abstieg Arzalpenscharte (Stollen): 2 Std. Abstieg Salzburg 1⁄6 Std.</text></doclang>",
+   "text": "Gehzeiten/Time Kreuzberg - Einstieg 1 Std. Einstieg - Ausstieg 2 Std. Abstieg Arzalpenscharte (Stollen): 2 Std. Abstieg Salzburg 1⁄6 Std.",
+   "seconds": 1.8,
+   "new_tokens": 63
+  }
+ },
+ "page_020__left__b002": {
+  "full": {
+   "raw": "<doclang><table><location value=\"0\"/><location value=\"0\"/><location value=\"511\"/><location value=\"511\"/><fcel/>X<fcel/>Gut<nl/><fcel/>Diff.<fcel/>C, Var. C/D<nl/><ecel/><fcel/>350 Hm 2 Std.<nl/><ecel/><fcel/>840 Hm 1 Std.<nl/><ecel/><fcel/>1½ Std.<nl/><ecel/><fcel/>0, SO<nl/><ecel/><fcel/>ab 14 J.<nl/><ecel/><fcel/>Juni - Okt.<nl/><ecel/><fcel/>2370 m<nl/><ecel/><fcel/>Gehzeiten/Time<nl/><ecel/><fcel/>Kreuzbergp. - Ernsteg. 1 Std.<nl/><ecel/><fcel/>Einstieg - Ausstieg. 2 Std.<nl/><ecel/><fcel/>Abstieg Arzalpenscharte<nl/><ecel/><fcel/>(Stollen): 2 Std. Abstieg<nl/><ecel/><fcel/>Salzburg: 11 Std.<nl/></table></doclang>",
+   "text": "X Gut\nDiff. C, Var. C/D\n350 Hm 2 Std.\n840 Hm 1 Std.\n1½ Std.\n0, SO\nab 14 J.\nJuni - Okt.\n2370 m\nGehzeiten/Time\nKreuzbergp. - Ernsteg. 1 Std.\nEinstieg - Ausstieg. 2 Std.\nAbstieg Arzalpenscharte\n(Stollen): 2 Std. Abstieg\nSalzburg: 11 Std.",
+   "seconds": 4.6,
+   "new_tokens": 160
+  },
+  "ocr": {
+   "raw": "<doclang></doclang>",
+   "text": "",
+   "seconds": 0.3,
+   "new_tokens": 3
+  }
+ },
+ "page_022__left__b005": {
+  "full": {
+   "raw": "<doclang><picture><label value=\"other\"/><layer value=\"background\"/><location value=\"0\"/><location value=\"0\"/><location value=\"511\"/><location value=\"511\"/></picture><text><location value=\"0\"/><location value=\"0\"/><location value=\"511\"/><location value=\"511\"/>achmeing 1,7</text><text><location value=\"0\"/><location value=\"35\"/><location value=\"511\"/><location value=\"366\"/>Sehr schön X Gut 7½ Std. 1450 Hm 3 Std. ab 14 J. Juli - Sept. E 12 38253</text><text><location value=\"0\"/><location value=\"371\"/><location value=\"511\"/><location value=\"483\"/>Gehzeiten/Time N 46.63352 E 12.41834 N 46.64206 Mit Beri - Mit. Lunelli, VI Sdt. 42</text></doclang>",
+   "text": "achmeing 1,7\nSehr schön X Gut 7½ Std. 1450 Hm 3 Std. ab 14 J. Juli - Sept. E 12 38253\nGehzeiten/Time N 46.63352 E 12.41834 N 46.64206 Mit Beri - Mit. Lunelli, VI Sdt. 42",
+   "seconds": 3.5,
+   "new_tokens": 113
+  },
+  "ocr": {
+   "raw": "<doclang></doclang>",
+   "text": "",
+   "seconds": 0.4,
+   "new_tokens": 3
+  }
+ },
+ "page_023__left__b002": {
+  "full": {
+   "raw": "<doclang><text><location value=\"0\"/><location value=\"0\"/><location value=\"511\"/><location value=\"511\"/><![CDATA[\"Ritugio Lunel- Ni. 1568 m. privat; Mitte Juni - Ende Sept. bew. Tel: +39 0435 67171. Infos: www.cait]]></text></doclang>",
+   "text": "",
+   "seconds": 37.1,
+   "new_tokens": 55
+  },
+  "ocr": {
+   "raw": "<doclang><text><![CDATA[\"Ritugio Lunel- Ni. 1568 m. privat; Mitte Juni - Ende Sept. bew. Tel: +39 0435 67171. Infos: www.cait]]></text></doclang>",
+   "text": "",
+   "seconds": 29.6,
+   "new_tokens": 50
+  }
+ },
+ "page_023__left__b004": {
+  "full": {
+   "raw": "<doclang><text><location value=\"0\"/><location value=\"0\"/><location value=\"511\"/><location value=\"511\"/><content>Ritugio Arto-\nmio Berti al Pope-\nra, 1950 m, CA; Ende\nJuni - Mitze Sept. bew. Tel:\n+39 0435 67155. Infos:\nwww.ritugioberti.it</content></text></doclang>",
+   "text": "Ritugio Arto-\nmio Berti al Pope-\nra, 1950 m, CA; Ende\nJuni - Mitze Sept. bew. Tel:\n+39 0435 67155. Infos:\nwww.ritugioberti.it",
+   "seconds": 1.9,
+   "new_tokens": 71
+  },
+  "ocr": {
+   "raw": "<doclang><text><content>Ritugio Arto-\nmio Berti al Pope-\nra, 1950 m, CA; Ende\nJuni - Mitze Sept. bew. Tel:\n+39 0435 67155. Infos:\nwww.ritugioberti.it</content></text></doclang>",
+   "text": "Ritugio Arto-\nmio Berti al Pope-\nra, 1950 m, CA; Ende\nJuni - Mitze Sept. bew. Tel:\n+39 0435 67155. Infos:\nwww.ritugioberti.it",
+   "seconds": 1.7,
+   "new_tokens": 67
+  }
+ },
+ "page_024__left__b003": {
+  "full": {
+   "raw": "<doclang><picture><label value=\"icon\"/><location value=\"0\"/><location value=\"0\"/><location value=\"511\"/><location value=\"511\"/></picture></doclang>",
+   "text": "",
+   "seconds": 27.8,
+   "new_tokens": 11
+  },
+  "ocr": {
+   "raw": "<doclang><text>Gehzeiten/Time</text><text>Rif. Lunelli - Einstg. Ferrata</text><text>Roghet 1⁄4 Std.;</text><text>Ferrata Roghel - Einstg.</text><text>Ferrata Gabriella 2⁄6 Std.,</text><text>Ferrata Gabriella - Rif.</text><text>Carducci 3⁄6 Std.</text></doclang>",
+   "text": "Gehzeiten/Time\nRif. Lunelli - Einstg. Ferrata\nRoghet 1⁄4 Std.;\nFerrata Roghel - Einstg.\nFerrata Gabriella 2⁄6 Std.,\nFerrata Gabriella - Rif.\nCarducci 3⁄6 Std.",
+   "seconds": 39.2,
+   "new_tokens": 84
+  }
+ },
+ "page_025__left__b004": {
+  "full": {
+   "raw": "<doclang><picture><label value=\"logo\"/><layer value=\"background\"/><location value=\"0\"/><location value=\"0\"/><location value=\"511\"/><location value=\"511\"/></picture></doclang>",
+   "text": "",
+   "seconds": 0.9,
+   "new_tokens": 14
+  },
+  "ocr": {
+   "raw": "<doclang><text><content><![CDATA['Rifugio Lunel-\nTi, 1568 m, privat; Mitze\nJuni - Ende Sept. bew. Tel:\n+39 0435 67171.]]></content></text></doclang>",
+   "text": "",
+   "seconds": 1.7,
+   "new_tokens": 50
+  }
+ },
+ "page_025__left__b009": {
+  "full": {
+   "raw": "<doclang><picture><label value=\"logo\"/><location value=\"0\"/><location value=\"0\"/><location value=\"511\"/><location value=\"511\"/></picture></doclang>",
+   "text": "",
+   "seconds": 0.3,
+   "new_tokens": 11
+  },
+  "ocr": {
+   "raw": "<doclang><text><content>Rifugio Anto-\nnio Berti al Pope-\nra, 1950 m, CA; Ende\nJuni - Mitze Sept. bew. Tel:\n+39 0435 67155. Infos:\nwww.rifugioberti.it</content></text></doclang>",
+   "text": "Rifugio Anto-\nnio Berti al Pope-\nra, 1950 m, CA; Ende\nJuni - Mitze Sept. bew. Tel:\n+39 0435 67155. Infos:\nwww.rifugioberti.it",
+   "seconds": 1.7,
+   "new_tokens": 66
+  }
+ },
+ "page_023__right__b003": {
+  "full": {
+   "raw": "<doclang><picture><label value=\"other\"/><location value=\"2\"/><location value=\"9\"/><location value=\"510\"/><location value=\"503\"/></picture></doclang>",
+   "text": "",
+   "seconds": 0.4,
+   "new_tokens": 11
+  },
+  "ocr": {
+   "raw": "<doclang><text>Stellung A/B Stellung A/B Stollen A</text></doclang>",
+   "text": "Stellung A/B Stellung A/B Stollen A",
+   "seconds": 0.6,
+   "new_tokens": 19
+  }
+ },
+ "page_025__right__b008": {
+  "full": {
+   "raw": "<doclang><picture><label value=\"map\"/><layer value=\"background\"/><location value=\"0\"/><location value=\"0\"/><location value=\"511\"/><location value=\"511\"/></picture></doclang>",
+   "text": "",
+   "seconds": 26.8,
+   "new_tokens": 14
+  },
+  "ocr": {
+   "raw": "<doclang></doclang>",
+   "text": "",
+   "seconds": 32.4,
+   "new_tokens": 3
+  }
+ },
+ "page_004__left__b001": {
+  "full": {
+   "raw": "<doclang><picture><label value=\"natural_image\"/><location value=\"0\"/><location value=\"0\"/><location value=\"511\"/><location value=\"511\"/></picture></doclang>",
+   "text": "",
+   "seconds": 25.8,
+   "new_tokens": 13
+  },
+  "ocr": {
+   "raw": "<doclang></doclang>",
+   "text": "",
+   "seconds": 28.7,
+   "new_tokens": 3
+  }
+ },
+ "page_004__left__b017": {
+  "full": {
+   "raw": "<doclang><picture><label value=\"natural_image\"/><location value=\"0\"/><location value=\"0\"/><location value=\"511\"/><location value=\"511\"/></picture></doclang>",
+   "text": "",
+   "seconds": 0.7,
+   "new_tokens": 13
+  },
+  "ocr": {
+   "raw": "<doclang></doclang>",
+   "text": "",
+   "seconds": 0.5,
+   "new_tokens": 3
+  }
+ },
+ "page_004__left__b018": {
+  "full": {
+   "raw": "<doclang><picture><label value=\"natural_image\"/><location value=\"0\"/><location value=\"0\"/><location value=\"511\"/><location value=\"511\"/></picture></doclang>",
+   "text": "",
+   "seconds": 0.7,
+   "new_tokens": 13
+  },
+  "ocr": {
+   "raw": "<doclang></doclang>",
+   "text": "",
+   "seconds": 0.5,
+   "new_tokens": 3
+  }
+ },
+ "page_016__right__b002": {
+  "full": {
+   "raw": "<doclang><picture><label value=\"natural_image\"/><location value=\"0\"/><location value=\"0\"/><location value=\"511\"/><location value=\"511\"/></picture></doclang>",
+   "text": "",
+   "seconds": 0.4,
+   "new_tokens": 13
+  },
+  "ocr": {
+   "raw": "<doclang></doclang>",
+   "text": "",
+   "seconds": 0.1,
+   "new_tokens": 3
+  }
+ }
+}
